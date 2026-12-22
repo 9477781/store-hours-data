@@ -11,23 +11,12 @@
       "region": "kanto"
     },
     "range": {
-      "from": "2026-12-22",
+      "from": "2026-12-23",
       "days": 10,
       "tz": "Asia/Tokyo",
       "rollover_at": "07:00"
     },
     "days": [
-      {
-        "date": "2026-12-22",
-        "weekday": "火",
-        "status": "open",
-        "hours": [
-          {
-            "open": "14:00",
-            "close": "24:00"
-          }
-        ]
-      },
       {
         "date": "2026-12-23",
         "weekday": "水",
@@ -126,9 +115,14 @@
             "close": "26:00"
           }
         ]
+      },
+      {
+        "date": "2027-01-01",
+        "weekday": "金",
+        "status": "holiday"
       }
     ],
-    "updatedAt": "2026-12-22T14:53:23.975Z"
+    "updatedAt": "2026-12-22T22:40:04.083Z"
   },
   {
     "store": {
@@ -142,23 +136,12 @@
       "region": "kanto"
     },
     "range": {
-      "from": "2026-12-22",
+      "from": "2026-12-23",
       "days": 10,
       "tz": "Asia/Tokyo",
       "rollover_at": "07:00"
     },
     "days": [
-      {
-        "date": "2026-12-22",
-        "weekday": "火",
-        "status": "open",
-        "hours": [
-          {
-            "open": "17:00",
-            "close": "24:00"
-          }
-        ]
-      },
       {
         "date": "2026-12-23",
         "weekday": "水",
@@ -257,9 +240,14 @@
             "close": "26:00"
           }
         ]
+      },
+      {
+        "date": "2027-01-01",
+        "weekday": "金",
+        "status": "holiday"
       }
     ],
-    "updatedAt": "2026-12-22T14:53:23.976Z"
+    "updatedAt": "2026-12-22T22:40:04.084Z"
   },
   {
     "store": {
@@ -273,23 +261,12 @@
       "region": "kanto"
     },
     "range": {
-      "from": "2026-12-22",
+      "from": "2026-12-23",
       "days": 10,
       "tz": "Asia/Tokyo",
       "rollover_at": "07:00"
     },
     "days": [
-      {
-        "date": "2026-12-22",
-        "weekday": "火",
-        "status": "open",
-        "hours": [
-          {
-            "open": "11:30",
-            "close": "23:30"
-          }
-        ]
-      },
       {
         "date": "2026-12-23",
         "weekday": "水",
@@ -382,9 +359,14 @@
         "date": "2026-12-31",
         "weekday": "木",
         "status": "holiday"
+      },
+      {
+        "date": "2027-01-01",
+        "weekday": "金",
+        "status": "holiday"
       }
     ],
-    "updatedAt": "2026-12-22T14:53:23.976Z"
+    "updatedAt": "2026-12-22T22:40:04.084Z"
   },
   {
     "store": {
@@ -398,27 +380,12 @@
       "region": "kanto"
     },
     "range": {
-      "from": "2026-12-22",
+      "from": "2026-12-23",
       "days": 10,
       "tz": "Asia/Tokyo",
       "rollover_at": "07:00"
     },
     "days": [
-      {
-        "date": "2026-12-22",
-        "weekday": "火",
-        "status": "open",
-        "hours": [
-          {
-            "open": "17:00",
-            "close": "19:30"
-          },
-          {
-            "open": "22:30",
-            "close": "24:30"
-          }
-        ]
-      },
       {
         "date": "2026-12-23",
         "weekday": "水",
@@ -517,9 +484,14 @@
             "close": "24:00"
           }
         ]
+      },
+      {
+        "date": "2027-01-01",
+        "weekday": "金",
+        "status": "holiday"
       }
     ],
-    "updatedAt": "2026-12-22T14:53:23.976Z"
+    "updatedAt": "2026-12-22T22:40:04.084Z"
   },
   {
     "store": {
@@ -533,23 +505,12 @@
       "region": "kanto"
     },
     "range": {
-      "from": "2026-12-22",
+      "from": "2026-12-23",
       "days": 10,
       "tz": "Asia/Tokyo",
       "rollover_at": "07:00"
     },
     "days": [
-      {
-        "date": "2026-12-22",
-        "weekday": "火",
-        "status": "open",
-        "hours": [
-          {
-            "open": "16:00",
-            "close": "24:30"
-          }
-        ]
-      },
       {
         "date": "2026-12-23",
         "weekday": "水",
@@ -648,9 +609,14 @@
             "close": "28:00"
           }
         ]
+      },
+      {
+        "date": "2027-01-01",
+        "weekday": "金",
+        "status": "holiday"
       }
     ],
-    "updatedAt": "2026-12-22T14:53:23.976Z"
+    "updatedAt": "2026-12-22T22:40:04.084Z"
   },
   {
     "store": {
@@ -664,23 +630,12 @@
       "region": "kanto"
     },
     "range": {
-      "from": "2026-12-22",
+      "from": "2026-12-23",
       "days": 10,
       "tz": "Asia/Tokyo",
       "rollover_at": "07:00"
     },
     "days": [
-      {
-        "date": "2026-12-22",
-        "weekday": "火",
-        "status": "open",
-        "hours": [
-          {
-            "open": "16:00",
-            "close": "26:00"
-          }
-        ]
-      },
       {
         "date": "2026-12-23",
         "weekday": "水",
@@ -779,9 +734,14 @@
             "close": "26:00"
           }
         ]
+      },
+      {
+        "date": "2027-01-01",
+        "weekday": "金",
+        "status": "holiday"
       }
     ],
-    "updatedAt": "2026-12-22T14:53:23.977Z"
+    "updatedAt": "2026-12-22T22:40:04.085Z"
   },
   {
     "store": {
@@ -795,23 +755,12 @@
       "region": "kanto"
     },
     "range": {
-      "from": "2026-12-22",
+      "from": "2026-12-23",
       "days": 10,
       "tz": "Asia/Tokyo",
       "rollover_at": "07:00"
     },
     "days": [
-      {
-        "date": "2026-12-22",
-        "weekday": "火",
-        "status": "open",
-        "hours": [
-          {
-            "open": "17:00",
-            "close": "24:00"
-          }
-        ]
-      },
       {
         "date": "2026-12-23",
         "weekday": "水",
@@ -910,9 +859,14 @@
             "close": "23:00"
           }
         ]
+      },
+      {
+        "date": "2027-01-01",
+        "weekday": "金",
+        "status": "holiday"
       }
     ],
-    "updatedAt": "2026-12-22T14:53:23.977Z"
+    "updatedAt": "2026-12-22T22:40:04.085Z"
   },
   {
     "store": {
@@ -926,23 +880,12 @@
       "region": "kanto"
     },
     "range": {
-      "from": "2026-12-22",
+      "from": "2026-12-23",
       "days": 10,
       "tz": "Asia/Tokyo",
       "rollover_at": "07:00"
     },
     "days": [
-      {
-        "date": "2026-12-22",
-        "weekday": "火",
-        "status": "open",
-        "hours": [
-          {
-            "open": "16:00",
-            "close": "26:00"
-          }
-        ]
-      },
       {
         "date": "2026-12-23",
         "weekday": "水",
@@ -1041,9 +984,14 @@
             "close": "29:00"
           }
         ]
+      },
+      {
+        "date": "2027-01-01",
+        "weekday": "金",
+        "status": "holiday"
       }
     ],
-    "updatedAt": "2026-12-22T14:53:23.977Z"
+    "updatedAt": "2026-12-22T22:40:04.085Z"
   },
   {
     "store": {
@@ -1057,23 +1005,12 @@
       "region": "kanto"
     },
     "range": {
-      "from": "2026-12-22",
+      "from": "2026-12-23",
       "days": 10,
       "tz": "Asia/Tokyo",
       "rollover_at": "07:00"
     },
     "days": [
-      {
-        "date": "2026-12-22",
-        "weekday": "火",
-        "status": "open",
-        "hours": [
-          {
-            "open": "17:00",
-            "close": "24:00"
-          }
-        ]
-      },
       {
         "date": "2026-12-23",
         "weekday": "水",
@@ -1172,9 +1109,14 @@
             "close": "26:00"
           }
         ]
+      },
+      {
+        "date": "2027-01-01",
+        "weekday": "金",
+        "status": "holiday"
       }
     ],
-    "updatedAt": "2026-12-22T14:53:23.977Z"
+    "updatedAt": "2026-12-22T22:40:04.085Z"
   },
   {
     "store": {
@@ -1188,23 +1130,12 @@
       "region": "kanto"
     },
     "range": {
-      "from": "2026-12-22",
+      "from": "2026-12-23",
       "days": 10,
       "tz": "Asia/Tokyo",
       "rollover_at": "07:00"
     },
     "days": [
-      {
-        "date": "2026-12-22",
-        "weekday": "火",
-        "status": "open",
-        "hours": [
-          {
-            "open": "16:00",
-            "close": "24:00"
-          }
-        ]
-      },
       {
         "date": "2026-12-23",
         "weekday": "水",
@@ -1297,9 +1228,14 @@
         "date": "2026-12-31",
         "weekday": "木",
         "status": "holiday"
+      },
+      {
+        "date": "2027-01-01",
+        "weekday": "金",
+        "status": "holiday"
       }
     ],
-    "updatedAt": "2026-12-22T14:53:23.977Z"
+    "updatedAt": "2026-12-22T22:40:04.085Z"
   },
   {
     "store": {
@@ -1313,23 +1249,12 @@
       "region": "kanto"
     },
     "range": {
-      "from": "2026-12-22",
+      "from": "2026-12-23",
       "days": 10,
       "tz": "Asia/Tokyo",
       "rollover_at": "07:00"
     },
     "days": [
-      {
-        "date": "2026-12-22",
-        "weekday": "火",
-        "status": "open",
-        "hours": [
-          {
-            "open": "11:30",
-            "close": "24:00"
-          }
-        ]
-      },
       {
         "date": "2026-12-23",
         "weekday": "水",
@@ -1428,9 +1353,14 @@
             "close": "25:00"
           }
         ]
+      },
+      {
+        "date": "2027-01-01",
+        "weekday": "金",
+        "status": "holiday"
       }
     ],
-    "updatedAt": "2026-12-22T14:53:23.978Z"
+    "updatedAt": "2026-12-22T22:40:04.085Z"
   },
   {
     "store": {
@@ -1444,17 +1374,12 @@
       "region": "kanto"
     },
     "range": {
-      "from": "2026-12-22",
+      "from": "2026-12-23",
       "days": 10,
       "tz": "Asia/Tokyo",
       "rollover_at": "07:00"
     },
     "days": [
-      {
-        "date": "2026-12-22",
-        "weekday": "火",
-        "status": "holiday"
-      },
       {
         "date": "2026-12-23",
         "weekday": "水",
@@ -1499,9 +1424,14 @@
         "date": "2026-12-31",
         "weekday": "木",
         "status": "holiday"
+      },
+      {
+        "date": "2027-01-01",
+        "weekday": "金",
+        "status": "holiday"
       }
     ],
-    "updatedAt": "2026-12-22T14:53:23.978Z"
+    "updatedAt": "2026-12-22T22:40:04.085Z"
   },
   {
     "store": {
@@ -1515,23 +1445,12 @@
       "region": "kanto"
     },
     "range": {
-      "from": "2026-12-22",
+      "from": "2026-12-23",
       "days": 10,
       "tz": "Asia/Tokyo",
       "rollover_at": "07:00"
     },
     "days": [
-      {
-        "date": "2026-12-22",
-        "weekday": "火",
-        "status": "open",
-        "hours": [
-          {
-            "open": "11:00",
-            "close": "24:00"
-          }
-        ]
-      },
       {
         "date": "2026-12-23",
         "weekday": "水",
@@ -1630,9 +1549,14 @@
             "close": "21:00"
           }
         ]
+      },
+      {
+        "date": "2027-01-01",
+        "weekday": "金",
+        "status": "holiday"
       }
     ],
-    "updatedAt": "2026-12-22T14:53:23.978Z"
+    "updatedAt": "2026-12-22T22:40:04.086Z"
   },
   {
     "store": {
@@ -1646,23 +1570,12 @@
       "region": "kanto"
     },
     "range": {
-      "from": "2026-12-22",
+      "from": "2026-12-23",
       "days": 10,
       "tz": "Asia/Tokyo",
       "rollover_at": "07:00"
     },
     "days": [
-      {
-        "date": "2026-12-22",
-        "weekday": "火",
-        "status": "open",
-        "hours": [
-          {
-            "open": "12:00",
-            "close": "23:30"
-          }
-        ]
-      },
       {
         "date": "2026-12-23",
         "weekday": "水",
@@ -1761,9 +1674,14 @@
             "close": "23:30"
           }
         ]
+      },
+      {
+        "date": "2027-01-01",
+        "weekday": "金",
+        "status": "holiday"
       }
     ],
-    "updatedAt": "2026-12-22T14:53:23.978Z"
+    "updatedAt": "2026-12-22T22:40:04.086Z"
   },
   {
     "store": {
@@ -1777,23 +1695,12 @@
       "region": "kanto"
     },
     "range": {
-      "from": "2026-12-22",
+      "from": "2026-12-23",
       "days": 10,
       "tz": "Asia/Tokyo",
       "rollover_at": "07:00"
     },
     "days": [
-      {
-        "date": "2026-12-22",
-        "weekday": "火",
-        "status": "open",
-        "hours": [
-          {
-            "open": "17:00",
-            "close": "24:00"
-          }
-        ]
-      },
       {
         "date": "2026-12-23",
         "weekday": "水",
@@ -1896,9 +1803,14 @@
             "close": "26:00"
           }
         ]
+      },
+      {
+        "date": "2027-01-01",
+        "weekday": "金",
+        "status": "holiday"
       }
     ],
-    "updatedAt": "2026-12-22T14:53:23.979Z"
+    "updatedAt": "2026-12-22T22:40:04.086Z"
   },
   {
     "store": {
@@ -1912,23 +1824,12 @@
       "region": "kanto"
     },
     "range": {
-      "from": "2026-12-22",
+      "from": "2026-12-23",
       "days": 10,
       "tz": "Asia/Tokyo",
       "rollover_at": "07:00"
     },
     "days": [
-      {
-        "date": "2026-12-22",
-        "weekday": "火",
-        "status": "open",
-        "hours": [
-          {
-            "open": "17:00",
-            "close": "24:00"
-          }
-        ]
-      },
       {
         "date": "2026-12-23",
         "weekday": "水",
@@ -2021,9 +1922,14 @@
         "date": "2026-12-31",
         "weekday": "木",
         "status": "holiday"
+      },
+      {
+        "date": "2027-01-01",
+        "weekday": "金",
+        "status": "holiday"
       }
     ],
-    "updatedAt": "2026-12-22T14:53:23.979Z"
+    "updatedAt": "2026-12-22T22:40:04.086Z"
   },
   {
     "store": {
@@ -2037,23 +1943,12 @@
       "region": "kanto"
     },
     "range": {
-      "from": "2026-12-22",
+      "from": "2026-12-23",
       "days": 10,
       "tz": "Asia/Tokyo",
       "rollover_at": "07:00"
     },
     "days": [
-      {
-        "date": "2026-12-22",
-        "weekday": "火",
-        "status": "open",
-        "hours": [
-          {
-            "open": "17:00",
-            "close": "25:00"
-          }
-        ]
-      },
       {
         "date": "2026-12-23",
         "weekday": "水",
@@ -2156,9 +2051,14 @@
             "close": "26:00"
           }
         ]
+      },
+      {
+        "date": "2027-01-01",
+        "weekday": "金",
+        "status": "holiday"
       }
     ],
-    "updatedAt": "2026-12-22T14:53:23.980Z"
+    "updatedAt": "2026-12-22T22:40:04.086Z"
   },
   {
     "store": {
@@ -2172,23 +2072,12 @@
       "region": "kanto"
     },
     "range": {
-      "from": "2026-12-22",
+      "from": "2026-12-23",
       "days": 10,
       "tz": "Asia/Tokyo",
       "rollover_at": "07:00"
     },
     "days": [
-      {
-        "date": "2026-12-22",
-        "weekday": "火",
-        "status": "open",
-        "hours": [
-          {
-            "open": "14:00",
-            "close": "26:00"
-          }
-        ]
-      },
       {
         "date": "2026-12-23",
         "weekday": "水",
@@ -2287,9 +2176,14 @@
             "close": "28:00"
           }
         ]
+      },
+      {
+        "date": "2027-01-01",
+        "weekday": "金",
+        "status": "holiday"
       }
     ],
-    "updatedAt": "2026-12-22T14:53:23.980Z"
+    "updatedAt": "2026-12-22T22:40:04.087Z"
   },
   {
     "store": {
@@ -2303,23 +2197,12 @@
       "region": "kanto"
     },
     "range": {
-      "from": "2026-12-22",
+      "from": "2026-12-23",
       "days": 10,
       "tz": "Asia/Tokyo",
       "rollover_at": "07:00"
     },
     "days": [
-      {
-        "date": "2026-12-22",
-        "weekday": "火",
-        "status": "open",
-        "hours": [
-          {
-            "open": "16:00",
-            "close": "24:00"
-          }
-        ]
-      },
       {
         "date": "2026-12-23",
         "weekday": "水",
@@ -2412,9 +2295,14 @@
         "date": "2026-12-31",
         "weekday": "木",
         "status": "holiday"
+      },
+      {
+        "date": "2027-01-01",
+        "weekday": "金",
+        "status": "holiday"
       }
     ],
-    "updatedAt": "2026-12-22T14:53:23.980Z"
+    "updatedAt": "2026-12-22T22:40:04.087Z"
   },
   {
     "store": {
@@ -2428,23 +2316,12 @@
       "region": "kanto"
     },
     "range": {
-      "from": "2026-12-22",
+      "from": "2026-12-23",
       "days": 10,
       "tz": "Asia/Tokyo",
       "rollover_at": "07:00"
     },
     "days": [
-      {
-        "date": "2026-12-22",
-        "weekday": "火",
-        "status": "open",
-        "hours": [
-          {
-            "open": "12:00",
-            "close": "24:00"
-          }
-        ]
-      },
       {
         "date": "2026-12-23",
         "weekday": "水",
@@ -2547,9 +2424,20 @@
             "close": "27:00"
           }
         ]
+      },
+      {
+        "date": "2027-01-01",
+        "weekday": "金",
+        "status": "open",
+        "hours": [
+          {
+            "open": "12:00",
+            "close": "23:30"
+          }
+        ]
       }
     ],
-    "updatedAt": "2026-12-22T14:53:23.980Z"
+    "updatedAt": "2026-12-22T22:40:04.087Z"
   },
   {
     "store": {
@@ -2563,23 +2451,12 @@
       "region": "kanto"
     },
     "range": {
-      "from": "2026-12-22",
+      "from": "2026-12-23",
       "days": 10,
       "tz": "Asia/Tokyo",
       "rollover_at": "07:00"
     },
     "days": [
-      {
-        "date": "2026-12-22",
-        "weekday": "火",
-        "status": "open",
-        "hours": [
-          {
-            "open": "12:00",
-            "close": "00:00"
-          }
-        ]
-      },
       {
         "date": "2026-12-23",
         "weekday": "水",
@@ -2678,9 +2555,14 @@
             "close": "02:00"
           }
         ]
+      },
+      {
+        "date": "2027-01-01",
+        "weekday": "金",
+        "status": "holiday"
       }
     ],
-    "updatedAt": "2026-12-22T14:53:23.991Z"
+    "updatedAt": "2026-12-22T22:40:04.087Z"
   },
   {
     "store": {
@@ -2694,23 +2576,12 @@
       "region": "kanto"
     },
     "range": {
-      "from": "2026-12-22",
+      "from": "2026-12-23",
       "days": 10,
       "tz": "Asia/Tokyo",
       "rollover_at": "07:00"
     },
     "days": [
-      {
-        "date": "2026-12-22",
-        "weekday": "火",
-        "status": "open",
-        "hours": [
-          {
-            "open": "14:00",
-            "close": "24:00"
-          }
-        ]
-      },
       {
         "date": "2026-12-23",
         "weekday": "水",
@@ -2803,9 +2674,14 @@
         "date": "2026-12-31",
         "weekday": "木",
         "status": "holiday"
+      },
+      {
+        "date": "2027-01-01",
+        "weekday": "金",
+        "status": "holiday"
       }
     ],
-    "updatedAt": "2026-12-22T14:53:23.992Z"
+    "updatedAt": "2026-12-22T22:40:04.087Z"
   },
   {
     "store": {
@@ -2819,23 +2695,12 @@
       "region": "kanto"
     },
     "range": {
-      "from": "2026-12-22",
+      "from": "2026-12-23",
       "days": 10,
       "tz": "Asia/Tokyo",
       "rollover_at": "07:00"
     },
     "days": [
-      {
-        "date": "2026-12-22",
-        "weekday": "火",
-        "status": "open",
-        "hours": [
-          {
-            "open": "12:00",
-            "close": "23:30"
-          }
-        ]
-      },
       {
         "date": "2026-12-23",
         "weekday": "水",
@@ -2934,9 +2799,14 @@
             "close": "26:00"
           }
         ]
+      },
+      {
+        "date": "2027-01-01",
+        "weekday": "金",
+        "status": "holiday"
       }
     ],
-    "updatedAt": "2026-12-22T14:53:23.992Z"
+    "updatedAt": "2026-12-22T22:40:04.087Z"
   },
   {
     "store": {
@@ -2950,23 +2820,12 @@
       "region": "kanto"
     },
     "range": {
-      "from": "2026-12-22",
+      "from": "2026-12-23",
       "days": 10,
       "tz": "Asia/Tokyo",
       "rollover_at": "07:00"
     },
     "days": [
-      {
-        "date": "2026-12-22",
-        "weekday": "火",
-        "status": "open",
-        "hours": [
-          {
-            "open": "19:30",
-            "close": "24:00"
-          }
-        ]
-      },
       {
         "date": "2026-12-23",
         "weekday": "水",
@@ -3065,9 +2924,14 @@
             "close": "22:00"
           }
         ]
+      },
+      {
+        "date": "2027-01-01",
+        "weekday": "金",
+        "status": "holiday"
       }
     ],
-    "updatedAt": "2026-12-22T14:53:23.992Z"
+    "updatedAt": "2026-12-22T22:40:04.087Z"
   },
   {
     "store": {
@@ -3081,23 +2945,12 @@
       "region": "kanto"
     },
     "range": {
-      "from": "2026-12-22",
+      "from": "2026-12-23",
       "days": 10,
       "tz": "Asia/Tokyo",
       "rollover_at": "07:00"
     },
     "days": [
-      {
-        "date": "2026-12-22",
-        "weekday": "火",
-        "status": "open",
-        "hours": [
-          {
-            "open": "17:00",
-            "close": "24:00"
-          }
-        ]
-      },
       {
         "date": "2026-12-23",
         "weekday": "水",
@@ -3196,9 +3049,14 @@
             "close": "25:00"
           }
         ]
+      },
+      {
+        "date": "2027-01-01",
+        "weekday": "金",
+        "status": "holiday"
       }
     ],
-    "updatedAt": "2026-12-22T14:53:23.992Z"
+    "updatedAt": "2026-12-22T22:40:04.087Z"
   },
   {
     "store": {
@@ -3212,23 +3070,12 @@
       "region": "kanto"
     },
     "range": {
-      "from": "2026-12-22",
+      "from": "2026-12-23",
       "days": 10,
       "tz": "Asia/Tokyo",
       "rollover_at": "07:00"
     },
     "days": [
-      {
-        "date": "2026-12-22",
-        "weekday": "火",
-        "status": "open",
-        "hours": [
-          {
-            "open": "14:00",
-            "close": "23:30"
-          }
-        ]
-      },
       {
         "date": "2026-12-23",
         "weekday": "水",
@@ -3327,9 +3174,14 @@
             "close": "27:00"
           }
         ]
+      },
+      {
+        "date": "2027-01-01",
+        "weekday": "金",
+        "status": "holiday"
       }
     ],
-    "updatedAt": "2026-12-22T14:53:23.992Z"
+    "updatedAt": "2026-12-22T22:40:04.087Z"
   },
   {
     "store": {
@@ -3343,23 +3195,12 @@
       "region": "kanto"
     },
     "range": {
-      "from": "2026-12-22",
+      "from": "2026-12-23",
       "days": 10,
       "tz": "Asia/Tokyo",
       "rollover_at": "07:00"
     },
     "days": [
-      {
-        "date": "2026-12-22",
-        "weekday": "火",
-        "status": "open",
-        "hours": [
-          {
-            "open": "16:00",
-            "close": "24:00"
-          }
-        ]
-      },
       {
         "date": "2026-12-23",
         "weekday": "水",
@@ -3458,9 +3299,14 @@
             "close": "27:00"
           }
         ]
+      },
+      {
+        "date": "2027-01-01",
+        "weekday": "金",
+        "status": "holiday"
       }
     ],
-    "updatedAt": "2026-12-22T14:53:23.992Z"
+    "updatedAt": "2026-12-22T22:40:04.087Z"
   },
   {
     "store": {
@@ -3474,23 +3320,12 @@
       "region": "kanto"
     },
     "range": {
-      "from": "2026-12-22",
+      "from": "2026-12-23",
       "days": 10,
       "tz": "Asia/Tokyo",
       "rollover_at": "07:00"
     },
     "days": [
-      {
-        "date": "2026-12-22",
-        "weekday": "火",
-        "status": "open",
-        "hours": [
-          {
-            "open": "17:00",
-            "close": "23:30"
-          }
-        ]
-      },
       {
         "date": "2026-12-23",
         "weekday": "水",
@@ -3583,9 +3418,14 @@
         "date": "2026-12-31",
         "weekday": "木",
         "status": "holiday"
+      },
+      {
+        "date": "2027-01-01",
+        "weekday": "金",
+        "status": "holiday"
       }
     ],
-    "updatedAt": "2026-12-22T14:53:23.992Z"
+    "updatedAt": "2026-12-22T22:40:04.087Z"
   },
   {
     "store": {
@@ -3599,23 +3439,12 @@
       "region": "kanto"
     },
     "range": {
-      "from": "2026-12-22",
+      "from": "2026-12-23",
       "days": 10,
       "tz": "Asia/Tokyo",
       "rollover_at": "07:00"
     },
     "days": [
-      {
-        "date": "2026-12-22",
-        "weekday": "火",
-        "status": "open",
-        "hours": [
-          {
-            "open": "12:00",
-            "close": "24:00"
-          }
-        ]
-      },
       {
         "date": "2026-12-23",
         "weekday": "水",
@@ -3714,9 +3543,14 @@
             "close": "22:00"
           }
         ]
+      },
+      {
+        "date": "2027-01-01",
+        "weekday": "金",
+        "status": "holiday"
       }
     ],
-    "updatedAt": "2026-12-22T14:53:23.993Z"
+    "updatedAt": "2026-12-22T22:40:04.135Z"
   },
   {
     "store": {
@@ -3730,23 +3564,12 @@
       "region": "kanto"
     },
     "range": {
-      "from": "2026-12-22",
+      "from": "2026-12-23",
       "days": 10,
       "tz": "Asia/Tokyo",
       "rollover_at": "07:00"
     },
     "days": [
-      {
-        "date": "2026-12-22",
-        "weekday": "火",
-        "status": "open",
-        "hours": [
-          {
-            "open": "16:00",
-            "close": "25:00"
-          }
-        ]
-      },
       {
         "date": "2026-12-23",
         "weekday": "水",
@@ -3845,9 +3668,14 @@
             "close": "29:00"
           }
         ]
+      },
+      {
+        "date": "2027-01-01",
+        "weekday": "金",
+        "status": "holiday"
       }
     ],
-    "updatedAt": "2026-12-22T14:53:23.993Z"
+    "updatedAt": "2026-12-22T22:40:04.135Z"
   },
   {
     "store": {
@@ -3861,23 +3689,12 @@
       "region": "kanto"
     },
     "range": {
-      "from": "2026-12-22",
+      "from": "2026-12-23",
       "days": 10,
       "tz": "Asia/Tokyo",
       "rollover_at": "07:00"
     },
     "days": [
-      {
-        "date": "2026-12-22",
-        "weekday": "火",
-        "status": "open",
-        "hours": [
-          {
-            "open": "16:00",
-            "close": "25:00"
-          }
-        ]
-      },
       {
         "date": "2026-12-23",
         "weekday": "水",
@@ -3976,9 +3793,14 @@
             "close": "26:00"
           }
         ]
+      },
+      {
+        "date": "2027-01-01",
+        "weekday": "金",
+        "status": "holiday"
       }
     ],
-    "updatedAt": "2026-12-22T14:53:23.993Z"
+    "updatedAt": "2026-12-22T22:40:04.135Z"
   },
   {
     "store": {
@@ -3992,23 +3814,12 @@
       "region": "kanto"
     },
     "range": {
-      "from": "2026-12-22",
+      "from": "2026-12-23",
       "days": 10,
       "tz": "Asia/Tokyo",
       "rollover_at": "07:00"
     },
     "days": [
-      {
-        "date": "2026-12-22",
-        "weekday": "火",
-        "status": "open",
-        "hours": [
-          {
-            "open": "15:00",
-            "close": "23:00"
-          }
-        ]
-      },
       {
         "date": "2026-12-23",
         "weekday": "水",
@@ -4107,9 +3918,14 @@
             "close": "26:00"
           }
         ]
+      },
+      {
+        "date": "2027-01-01",
+        "weekday": "金",
+        "status": "holiday"
       }
     ],
-    "updatedAt": "2026-12-22T14:53:23.993Z"
+    "updatedAt": "2026-12-22T22:40:04.135Z"
   },
   {
     "store": {
@@ -4123,23 +3939,12 @@
       "region": "kanto"
     },
     "range": {
-      "from": "2026-12-22",
+      "from": "2026-12-23",
       "days": 10,
       "tz": "Asia/Tokyo",
       "rollover_at": "07:00"
     },
     "days": [
-      {
-        "date": "2026-12-22",
-        "weekday": "火",
-        "status": "open",
-        "hours": [
-          {
-            "open": "16:00",
-            "close": "23:30"
-          }
-        ]
-      },
       {
         "date": "2026-12-23",
         "weekday": "水",
@@ -4238,9 +4043,14 @@
             "close": "24:00"
           }
         ]
+      },
+      {
+        "date": "2027-01-01",
+        "weekday": "金",
+        "status": "holiday"
       }
     ],
-    "updatedAt": "2026-12-22T14:53:23.993Z"
+    "updatedAt": "2026-12-22T22:40:04.135Z"
   },
   {
     "store": {
@@ -4254,23 +4064,12 @@
       "region": "kanto"
     },
     "range": {
-      "from": "2026-12-22",
+      "from": "2026-12-23",
       "days": 10,
       "tz": "Asia/Tokyo",
       "rollover_at": "07:00"
     },
     "days": [
-      {
-        "date": "2026-12-22",
-        "weekday": "火",
-        "status": "open",
-        "hours": [
-          {
-            "open": "17:00",
-            "close": "26:00"
-          }
-        ]
-      },
       {
         "date": "2026-12-23",
         "weekday": "水",
@@ -4369,9 +4168,14 @@
             "close": "27:00"
           }
         ]
+      },
+      {
+        "date": "2027-01-01",
+        "weekday": "金",
+        "status": "holiday"
       }
     ],
-    "updatedAt": "2026-12-22T14:53:23.993Z"
+    "updatedAt": "2026-12-22T22:40:04.136Z"
   },
   {
     "store": {
@@ -4385,23 +4189,12 @@
       "region": "kanto"
     },
     "range": {
-      "from": "2026-12-22",
+      "from": "2026-12-23",
       "days": 10,
       "tz": "Asia/Tokyo",
       "rollover_at": "07:00"
     },
     "days": [
-      {
-        "date": "2026-12-22",
-        "weekday": "火",
-        "status": "open",
-        "hours": [
-          {
-            "open": "16:00",
-            "close": "24:30"
-          }
-        ]
-      },
       {
         "date": "2026-12-23",
         "weekday": "水",
@@ -4500,9 +4293,14 @@
             "close": "25:00"
           }
         ]
+      },
+      {
+        "date": "2027-01-01",
+        "weekday": "金",
+        "status": "holiday"
       }
     ],
-    "updatedAt": "2026-12-22T14:53:23.993Z"
+    "updatedAt": "2026-12-22T22:40:04.136Z"
   },
   {
     "store": {
@@ -4516,23 +4314,12 @@
       "region": "kanto"
     },
     "range": {
-      "from": "2026-12-22",
+      "from": "2026-12-23",
       "days": 10,
       "tz": "Asia/Tokyo",
       "rollover_at": "07:00"
     },
     "days": [
-      {
-        "date": "2026-12-22",
-        "weekday": "火",
-        "status": "open",
-        "hours": [
-          {
-            "open": "17:00",
-            "close": "24:00"
-          }
-        ]
-      },
       {
         "date": "2026-12-23",
         "weekday": "水",
@@ -4631,9 +4418,14 @@
             "close": "20:00"
           }
         ]
+      },
+      {
+        "date": "2027-01-01",
+        "weekday": "金",
+        "status": "holiday"
       }
     ],
-    "updatedAt": "2026-12-22T14:53:23.993Z"
+    "updatedAt": "2026-12-22T22:40:04.136Z"
   },
   {
     "store": {
@@ -4647,23 +4439,12 @@
       "region": "kanto"
     },
     "range": {
-      "from": "2026-12-22",
+      "from": "2026-12-23",
       "days": 10,
       "tz": "Asia/Tokyo",
       "rollover_at": "07:00"
     },
     "days": [
-      {
-        "date": "2026-12-22",
-        "weekday": "火",
-        "status": "open",
-        "hours": [
-          {
-            "open": "16:00",
-            "close": "23:30"
-          }
-        ]
-      },
       {
         "date": "2026-12-23",
         "weekday": "水",
@@ -4744,9 +4525,20 @@
         "date": "2026-12-31",
         "weekday": "木",
         "status": "holiday"
+      },
+      {
+        "date": "2027-01-01",
+        "weekday": "金",
+        "status": "open",
+        "hours": [
+          {
+            "open": "12:00",
+            "close": "19:00"
+          }
+        ]
       }
     ],
-    "updatedAt": "2026-12-22T14:53:23.993Z"
+    "updatedAt": "2026-12-22T22:40:04.136Z"
   },
   {
     "store": {
@@ -4760,23 +4552,12 @@
       "region": "kanto"
     },
     "range": {
-      "from": "2026-12-22",
+      "from": "2026-12-23",
       "days": 10,
       "tz": "Asia/Tokyo",
       "rollover_at": "07:00"
     },
     "days": [
-      {
-        "date": "2026-12-22",
-        "weekday": "火",
-        "status": "open",
-        "hours": [
-          {
-            "open": "12:00",
-            "close": "23:00"
-          }
-        ]
-      },
       {
         "date": "2026-12-23",
         "weekday": "水",
@@ -4845,9 +4626,14 @@
         "date": "2026-12-31",
         "weekday": "木",
         "status": "holiday"
+      },
+      {
+        "date": "2027-01-01",
+        "weekday": "金",
+        "status": "holiday"
       }
     ],
-    "updatedAt": "2026-12-22T14:53:23.993Z"
+    "updatedAt": "2026-12-22T22:40:04.138Z"
   },
   {
     "store": {
@@ -4861,23 +4647,12 @@
       "region": "kanto"
     },
     "range": {
-      "from": "2026-12-22",
+      "from": "2026-12-23",
       "days": 10,
       "tz": "Asia/Tokyo",
       "rollover_at": "07:00"
     },
     "days": [
-      {
-        "date": "2026-12-22",
-        "weekday": "火",
-        "status": "open",
-        "hours": [
-          {
-            "open": "12:00",
-            "close": "24:00"
-          }
-        ]
-      },
       {
         "date": "2026-12-23",
         "weekday": "水",
@@ -4976,9 +4751,14 @@
             "close": "25:00"
           }
         ]
+      },
+      {
+        "date": "2027-01-01",
+        "weekday": "金",
+        "status": "holiday"
       }
     ],
-    "updatedAt": "2026-12-22T14:53:23.994Z"
+    "updatedAt": "2026-12-22T22:40:04.138Z"
   },
   {
     "store": {
@@ -4992,23 +4772,12 @@
       "region": "kanto"
     },
     "range": {
-      "from": "2026-12-22",
+      "from": "2026-12-23",
       "days": 10,
       "tz": "Asia/Tokyo",
       "rollover_at": "07:00"
     },
     "days": [
-      {
-        "date": "2026-12-22",
-        "weekday": "火",
-        "status": "open",
-        "hours": [
-          {
-            "open": "12:00",
-            "close": "23:30"
-          }
-        ]
-      },
       {
         "date": "2026-12-23",
         "weekday": "水",
@@ -5095,9 +4864,14 @@
         "date": "2026-12-31",
         "weekday": "木",
         "status": "holiday"
+      },
+      {
+        "date": "2027-01-01",
+        "weekday": "金",
+        "status": "holiday"
       }
     ],
-    "updatedAt": "2026-12-22T14:53:23.994Z"
+    "updatedAt": "2026-12-22T22:40:04.139Z"
   },
   {
     "store": {
@@ -5111,23 +4885,12 @@
       "region": "kanto"
     },
     "range": {
-      "from": "2026-12-22",
+      "from": "2026-12-23",
       "days": 10,
       "tz": "Asia/Tokyo",
       "rollover_at": "07:00"
     },
     "days": [
-      {
-        "date": "2026-12-22",
-        "weekday": "火",
-        "status": "open",
-        "hours": [
-          {
-            "open": "12:00",
-            "close": "23:30"
-          }
-        ]
-      },
       {
         "date": "2026-12-23",
         "weekday": "水",
@@ -5220,9 +4983,14 @@
         "date": "2026-12-31",
         "weekday": "木",
         "status": "holiday"
+      },
+      {
+        "date": "2027-01-01",
+        "weekday": "金",
+        "status": "holiday"
       }
     ],
-    "updatedAt": "2026-12-22T14:53:23.994Z"
+    "updatedAt": "2026-12-22T22:40:04.139Z"
   },
   {
     "store": {
@@ -5236,27 +5004,12 @@
       "region": "kanto"
     },
     "range": {
-      "from": "2026-12-22",
+      "from": "2026-12-23",
       "days": 10,
       "tz": "Asia/Tokyo",
       "rollover_at": "07:00"
     },
     "days": [
-      {
-        "date": "2026-12-22",
-        "weekday": "火",
-        "status": "open",
-        "hours": [
-          {
-            "open": "16:00",
-            "close": "17:30"
-          },
-          {
-            "open": "21:00",
-            "close": "25:00"
-          }
-        ]
-      },
       {
         "date": "2026-12-23",
         "weekday": "水",
@@ -5363,9 +5116,14 @@
             "close": "25:00"
           }
         ]
+      },
+      {
+        "date": "2027-01-01",
+        "weekday": "金",
+        "status": "holiday"
       }
     ],
-    "updatedAt": "2026-12-22T14:53:23.994Z"
+    "updatedAt": "2026-12-22T22:40:04.139Z"
   },
   {
     "store": {
@@ -5379,23 +5137,12 @@
       "region": "kanto"
     },
     "range": {
-      "from": "2026-12-22",
+      "from": "2026-12-23",
       "days": 10,
       "tz": "Asia/Tokyo",
       "rollover_at": "07:00"
     },
     "days": [
-      {
-        "date": "2026-12-22",
-        "weekday": "火",
-        "status": "open",
-        "hours": [
-          {
-            "open": "16:00",
-            "close": "24:00"
-          }
-        ]
-      },
       {
         "date": "2026-12-23",
         "weekday": "水",
@@ -5494,9 +5241,14 @@
             "close": "23:30"
           }
         ]
+      },
+      {
+        "date": "2027-01-01",
+        "weekday": "金",
+        "status": "holiday"
       }
     ],
-    "updatedAt": "2026-12-22T14:53:23.994Z"
+    "updatedAt": "2026-12-22T22:40:04.139Z"
   },
   {
     "store": {
@@ -5510,27 +5262,12 @@
       "region": "kanto"
     },
     "range": {
-      "from": "2026-12-22",
+      "from": "2026-12-23",
       "days": 10,
       "tz": "Asia/Tokyo",
       "rollover_at": "07:00"
     },
     "days": [
-      {
-        "date": "2026-12-22",
-        "weekday": "火",
-        "status": "open",
-        "hours": [
-          {
-            "open": "17:00",
-            "close": "19:00"
-          },
-          {
-            "open": "22:30",
-            "close": "25:00"
-          }
-        ]
-      },
       {
         "date": "2026-12-23",
         "weekday": "水",
@@ -5633,9 +5370,14 @@
             "close": "28:00"
           }
         ]
+      },
+      {
+        "date": "2027-01-01",
+        "weekday": "金",
+        "status": "holiday"
       }
     ],
-    "updatedAt": "2026-12-22T14:53:23.994Z"
+    "updatedAt": "2026-12-22T22:40:04.139Z"
   },
   {
     "store": {
@@ -5649,23 +5391,12 @@
       "region": "kanto"
     },
     "range": {
-      "from": "2026-12-22",
+      "from": "2026-12-23",
       "days": 10,
       "tz": "Asia/Tokyo",
       "rollover_at": "07:00"
     },
     "days": [
-      {
-        "date": "2026-12-22",
-        "weekday": "火",
-        "status": "open",
-        "hours": [
-          {
-            "open": "11:00",
-            "close": "20:00"
-          }
-        ]
-      },
       {
         "date": "2026-12-23",
         "weekday": "水",
@@ -5764,9 +5495,14 @@
             "close": "22:00"
           }
         ]
+      },
+      {
+        "date": "2027-01-01",
+        "weekday": "金",
+        "status": "holiday"
       }
     ],
-    "updatedAt": "2026-12-22T14:53:23.995Z"
+    "updatedAt": "2026-12-22T22:40:04.139Z"
   },
   {
     "store": {
@@ -5780,23 +5516,12 @@
       "region": "kanto"
     },
     "range": {
-      "from": "2026-12-22",
+      "from": "2026-12-23",
       "days": 10,
       "tz": "Asia/Tokyo",
       "rollover_at": "07:00"
     },
     "days": [
-      {
-        "date": "2026-12-22",
-        "weekday": "火",
-        "status": "open",
-        "hours": [
-          {
-            "open": "16:00",
-            "close": "00:00"
-          }
-        ]
-      },
       {
         "date": "2026-12-23",
         "weekday": "水",
@@ -5895,9 +5620,14 @@
             "close": "01:00"
           }
         ]
+      },
+      {
+        "date": "2027-01-01",
+        "weekday": "金",
+        "status": "holiday"
       }
     ],
-    "updatedAt": "2026-12-22T14:53:23.995Z"
+    "updatedAt": "2026-12-22T22:40:04.140Z"
   },
   {
     "store": {
@@ -5911,23 +5641,12 @@
       "region": "kanto"
     },
     "range": {
-      "from": "2026-12-22",
+      "from": "2026-12-23",
       "days": 10,
       "tz": "Asia/Tokyo",
       "rollover_at": "07:00"
     },
     "days": [
-      {
-        "date": "2026-12-22",
-        "weekday": "火",
-        "status": "open",
-        "hours": [
-          {
-            "open": "16:00",
-            "close": "00:00"
-          }
-        ]
-      },
       {
         "date": "2026-12-23",
         "weekday": "水",
@@ -6026,9 +5745,14 @@
             "close": "02:00"
           }
         ]
+      },
+      {
+        "date": "2027-01-01",
+        "weekday": "金",
+        "status": "holiday"
       }
     ],
-    "updatedAt": "2026-12-22T14:53:23.995Z"
+    "updatedAt": "2026-12-22T22:40:04.140Z"
   },
   {
     "store": {
@@ -6042,23 +5766,12 @@
       "region": "kanto"
     },
     "range": {
-      "from": "2026-12-22",
+      "from": "2026-12-23",
       "days": 10,
       "tz": "Asia/Tokyo",
       "rollover_at": "07:00"
     },
     "days": [
-      {
-        "date": "2026-12-22",
-        "weekday": "火",
-        "status": "open",
-        "hours": [
-          {
-            "open": "17:00",
-            "close": "00:00"
-          }
-        ]
-      },
       {
         "date": "2026-12-23",
         "weekday": "水",
@@ -6161,9 +5874,14 @@
             "close": "01:00"
           }
         ]
+      },
+      {
+        "date": "2027-01-01",
+        "weekday": "金",
+        "status": "holiday"
       }
     ],
-    "updatedAt": "2026-12-22T14:53:23.995Z"
+    "updatedAt": "2026-12-22T22:40:04.140Z"
   },
   {
     "store": {
@@ -6177,23 +5895,12 @@
       "region": "kanto"
     },
     "range": {
-      "from": "2026-12-22",
+      "from": "2026-12-23",
       "days": 10,
       "tz": "Asia/Tokyo",
       "rollover_at": "07:00"
     },
     "days": [
-      {
-        "date": "2026-12-22",
-        "weekday": "火",
-        "status": "open",
-        "hours": [
-          {
-            "open": "17:00",
-            "close": "24:30"
-          }
-        ]
-      },
       {
         "date": "2026-12-23",
         "weekday": "水",
@@ -6292,9 +5999,14 @@
             "close": "26:00"
           }
         ]
+      },
+      {
+        "date": "2027-01-01",
+        "weekday": "金",
+        "status": "holiday"
       }
     ],
-    "updatedAt": "2026-12-22T14:53:23.995Z"
+    "updatedAt": "2026-12-22T22:40:04.140Z"
   },
   {
     "store": {
@@ -6308,23 +6020,12 @@
       "region": "kanto"
     },
     "range": {
-      "from": "2026-12-22",
+      "from": "2026-12-23",
       "days": 10,
       "tz": "Asia/Tokyo",
       "rollover_at": "07:00"
     },
     "days": [
-      {
-        "date": "2026-12-22",
-        "weekday": "火",
-        "status": "open",
-        "hours": [
-          {
-            "open": "16:00",
-            "close": "24:00"
-          }
-        ]
-      },
       {
         "date": "2026-12-23",
         "weekday": "水",
@@ -6423,9 +6124,14 @@
             "close": "24:30"
           }
         ]
+      },
+      {
+        "date": "2027-01-01",
+        "weekday": "金",
+        "status": "holiday"
       }
     ],
-    "updatedAt": "2026-12-22T14:53:23.995Z"
+    "updatedAt": "2026-12-22T22:40:04.140Z"
   },
   {
     "store": {
@@ -6439,23 +6145,12 @@
       "region": "tohoku"
     },
     "range": {
-      "from": "2026-12-22",
+      "from": "2026-12-23",
       "days": 10,
       "tz": "Asia/Tokyo",
       "rollover_at": "07:00"
     },
     "days": [
-      {
-        "date": "2026-12-22",
-        "weekday": "火",
-        "status": "open",
-        "hours": [
-          {
-            "open": "15:00",
-            "close": "25:00"
-          }
-        ]
-      },
       {
         "date": "2026-12-23",
         "weekday": "水",
@@ -6554,9 +6249,14 @@
             "close": "26:00"
           }
         ]
+      },
+      {
+        "date": "2027-01-01",
+        "weekday": "金",
+        "status": "holiday"
       }
     ],
-    "updatedAt": "2026-12-22T14:53:23.995Z"
+    "updatedAt": "2026-12-22T22:40:04.141Z"
   },
   {
     "store": {
@@ -6570,23 +6270,12 @@
       "region": "tohoku"
     },
     "range": {
-      "from": "2026-12-22",
+      "from": "2026-12-23",
       "days": 10,
       "tz": "Asia/Tokyo",
       "rollover_at": "07:00"
     },
     "days": [
-      {
-        "date": "2026-12-22",
-        "weekday": "火",
-        "status": "open",
-        "hours": [
-          {
-            "open": "16:00",
-            "close": "25:00"
-          }
-        ]
-      },
       {
         "date": "2026-12-23",
         "weekday": "水",
@@ -6685,9 +6374,14 @@
             "close": "26:00"
           }
         ]
+      },
+      {
+        "date": "2027-01-01",
+        "weekday": "金",
+        "status": "holiday"
       }
     ],
-    "updatedAt": "2026-12-22T14:53:23.996Z"
+    "updatedAt": "2026-12-22T22:40:04.141Z"
   },
   {
     "store": {
@@ -6701,23 +6395,12 @@
       "region": "kanto"
     },
     "range": {
-      "from": "2026-12-22",
+      "from": "2026-12-23",
       "days": 10,
       "tz": "Asia/Tokyo",
       "rollover_at": "07:00"
     },
     "days": [
-      {
-        "date": "2026-12-22",
-        "weekday": "火",
-        "status": "open",
-        "hours": [
-          {
-            "open": "12:00",
-            "close": "23:30"
-          }
-        ]
-      },
       {
         "date": "2026-12-23",
         "weekday": "水",
@@ -6816,9 +6499,14 @@
             "close": "25:00"
           }
         ]
+      },
+      {
+        "date": "2027-01-01",
+        "weekday": "金",
+        "status": "holiday"
       }
     ],
-    "updatedAt": "2026-12-22T14:53:23.996Z"
+    "updatedAt": "2026-12-22T22:40:04.141Z"
   },
   {
     "store": {
@@ -6832,23 +6520,12 @@
       "region": "kanto"
     },
     "range": {
-      "from": "2026-12-22",
+      "from": "2026-12-23",
       "days": 10,
       "tz": "Asia/Tokyo",
       "rollover_at": "07:00"
     },
     "days": [
-      {
-        "date": "2026-12-22",
-        "weekday": "火",
-        "status": "open",
-        "hours": [
-          {
-            "open": "17:00",
-            "close": "24:00"
-          }
-        ]
-      },
       {
         "date": "2026-12-23",
         "weekday": "水",
@@ -6947,9 +6624,14 @@
             "close": "25:00"
           }
         ]
+      },
+      {
+        "date": "2027-01-01",
+        "weekday": "金",
+        "status": "holiday"
       }
     ],
-    "updatedAt": "2026-12-22T14:53:23.996Z"
+    "updatedAt": "2026-12-22T22:40:04.141Z"
   },
   {
     "store": {
@@ -6963,23 +6645,12 @@
       "region": "kanto"
     },
     "range": {
-      "from": "2026-12-22",
+      "from": "2026-12-23",
       "days": 10,
       "tz": "Asia/Tokyo",
       "rollover_at": "07:00"
     },
     "days": [
-      {
-        "date": "2026-12-22",
-        "weekday": "火",
-        "status": "open",
-        "hours": [
-          {
-            "open": "17:00",
-            "close": "24:00"
-          }
-        ]
-      },
       {
         "date": "2026-12-23",
         "weekday": "水",
@@ -7078,9 +6749,14 @@
             "close": "25:00"
           }
         ]
+      },
+      {
+        "date": "2027-01-01",
+        "weekday": "金",
+        "status": "holiday"
       }
     ],
-    "updatedAt": "2026-12-22T14:53:23.996Z"
+    "updatedAt": "2026-12-22T22:40:04.141Z"
   },
   {
     "store": {
@@ -7094,23 +6770,12 @@
       "region": "kanto"
     },
     "range": {
-      "from": "2026-12-22",
+      "from": "2026-12-23",
       "days": 10,
       "tz": "Asia/Tokyo",
       "rollover_at": "07:00"
     },
     "days": [
-      {
-        "date": "2026-12-22",
-        "weekday": "火",
-        "status": "open",
-        "hours": [
-          {
-            "open": "17:00",
-            "close": "24:00"
-          }
-        ]
-      },
       {
         "date": "2026-12-23",
         "weekday": "水",
@@ -7209,9 +6874,14 @@
             "close": "26:00"
           }
         ]
+      },
+      {
+        "date": "2027-01-01",
+        "weekday": "金",
+        "status": "holiday"
       }
     ],
-    "updatedAt": "2026-12-22T14:53:23.996Z"
+    "updatedAt": "2026-12-22T22:40:04.143Z"
   },
   {
     "store": {
@@ -7225,23 +6895,12 @@
       "region": "kanto"
     },
     "range": {
-      "from": "2026-12-22",
+      "from": "2026-12-23",
       "days": 10,
       "tz": "Asia/Tokyo",
       "rollover_at": "07:00"
     },
     "days": [
-      {
-        "date": "2026-12-22",
-        "weekday": "火",
-        "status": "open",
-        "hours": [
-          {
-            "open": "17:00",
-            "close": "24:00"
-          }
-        ]
-      },
       {
         "date": "2026-12-23",
         "weekday": "水",
@@ -7340,9 +6999,14 @@
             "close": "25:00"
           }
         ]
+      },
+      {
+        "date": "2027-01-01",
+        "weekday": "金",
+        "status": "holiday"
       }
     ],
-    "updatedAt": "2026-12-22T14:53:23.996Z"
+    "updatedAt": "2026-12-22T22:40:04.143Z"
   },
   {
     "store": {
@@ -7356,23 +7020,12 @@
       "region": "kanto"
     },
     "range": {
-      "from": "2026-12-22",
+      "from": "2026-12-23",
       "days": 10,
       "tz": "Asia/Tokyo",
       "rollover_at": "07:00"
     },
     "days": [
-      {
-        "date": "2026-12-22",
-        "weekday": "火",
-        "status": "open",
-        "hours": [
-          {
-            "open": "14:00",
-            "close": "24:00"
-          }
-        ]
-      },
       {
         "date": "2026-12-23",
         "weekday": "水",
@@ -7475,9 +7128,14 @@
             "close": "25:00"
           }
         ]
+      },
+      {
+        "date": "2027-01-01",
+        "weekday": "金",
+        "status": "holiday"
       }
     ],
-    "updatedAt": "2026-12-22T14:53:23.996Z"
+    "updatedAt": "2026-12-22T22:40:04.143Z"
   },
   {
     "store": {
@@ -7491,23 +7149,12 @@
       "region": "kanto"
     },
     "range": {
-      "from": "2026-12-22",
+      "from": "2026-12-23",
       "days": 10,
       "tz": "Asia/Tokyo",
       "rollover_at": "07:00"
     },
     "days": [
-      {
-        "date": "2026-12-22",
-        "weekday": "火",
-        "status": "open",
-        "hours": [
-          {
-            "open": "17:00",
-            "close": "24:00"
-          }
-        ]
-      },
       {
         "date": "2026-12-23",
         "weekday": "水",
@@ -7606,9 +7253,14 @@
             "close": "25:00"
           }
         ]
+      },
+      {
+        "date": "2027-01-01",
+        "weekday": "金",
+        "status": "holiday"
       }
     ],
-    "updatedAt": "2026-12-22T14:53:23.996Z"
+    "updatedAt": "2026-12-22T22:40:04.143Z"
   },
   {
     "store": {
@@ -7622,23 +7274,12 @@
       "region": "kanto"
     },
     "range": {
-      "from": "2026-12-22",
+      "from": "2026-12-23",
       "days": 10,
       "tz": "Asia/Tokyo",
       "rollover_at": "07:00"
     },
     "days": [
-      {
-        "date": "2026-12-22",
-        "weekday": "火",
-        "status": "open",
-        "hours": [
-          {
-            "open": "11:00",
-            "close": "23:00"
-          }
-        ]
-      },
       {
         "date": "2026-12-23",
         "weekday": "水",
@@ -7737,9 +7378,20 @@
             "close": "26:00"
           }
         ]
+      },
+      {
+        "date": "2027-01-01",
+        "weekday": "金",
+        "status": "open",
+        "hours": [
+          {
+            "open": "10:00",
+            "close": "23:00"
+          }
+        ]
       }
     ],
-    "updatedAt": "2026-12-22T14:53:23.996Z"
+    "updatedAt": "2026-12-22T22:40:04.143Z"
   },
   {
     "store": {
@@ -7753,23 +7405,12 @@
       "region": "kanto"
     },
     "range": {
-      "from": "2026-12-22",
+      "from": "2026-12-23",
       "days": 10,
       "tz": "Asia/Tokyo",
       "rollover_at": "07:00"
     },
     "days": [
-      {
-        "date": "2026-12-22",
-        "weekday": "火",
-        "status": "open",
-        "hours": [
-          {
-            "open": "11:00",
-            "close": "22:00"
-          }
-        ]
-      },
       {
         "date": "2026-12-23",
         "weekday": "水",
@@ -7868,9 +7509,20 @@
             "close": "22:00"
           }
         ]
+      },
+      {
+        "date": "2027-01-01",
+        "weekday": "金",
+        "status": "open",
+        "hours": [
+          {
+            "open": "10:00",
+            "close": "22:00"
+          }
+        ]
       }
     ],
-    "updatedAt": "2026-12-22T14:53:23.996Z"
+    "updatedAt": "2026-12-22T22:40:04.146Z"
   },
   {
     "store": {
@@ -7884,23 +7536,12 @@
       "region": "kanto"
     },
     "range": {
-      "from": "2026-12-22",
+      "from": "2026-12-23",
       "days": 10,
       "tz": "Asia/Tokyo",
       "rollover_at": "07:00"
     },
     "days": [
-      {
-        "date": "2026-12-22",
-        "weekday": "火",
-        "status": "open",
-        "hours": [
-          {
-            "open": "16:00",
-            "close": "24:00"
-          }
-        ]
-      },
       {
         "date": "2026-12-23",
         "weekday": "水",
@@ -7999,9 +7640,14 @@
             "close": "25:00"
           }
         ]
+      },
+      {
+        "date": "2027-01-01",
+        "weekday": "金",
+        "status": "holiday"
       }
     ],
-    "updatedAt": "2026-12-22T14:53:23.996Z"
+    "updatedAt": "2026-12-22T22:40:04.158Z"
   },
   {
     "store": {
@@ -8015,23 +7661,12 @@
       "region": "kanto"
     },
     "range": {
-      "from": "2026-12-22",
+      "from": "2026-12-23",
       "days": 10,
       "tz": "Asia/Tokyo",
       "rollover_at": "07:00"
     },
     "days": [
-      {
-        "date": "2026-12-22",
-        "weekday": "火",
-        "status": "open",
-        "hours": [
-          {
-            "open": "16:00",
-            "close": "24:00"
-          }
-        ]
-      },
       {
         "date": "2026-12-23",
         "weekday": "水",
@@ -8130,9 +7765,14 @@
             "close": "27:00"
           }
         ]
+      },
+      {
+        "date": "2027-01-01",
+        "weekday": "金",
+        "status": "holiday"
       }
     ],
-    "updatedAt": "2026-12-22T14:53:23.996Z"
+    "updatedAt": "2026-12-22T22:40:04.158Z"
   },
   {
     "store": {
@@ -8146,23 +7786,12 @@
       "region": "kanto"
     },
     "range": {
-      "from": "2026-12-22",
+      "from": "2026-12-23",
       "days": 10,
       "tz": "Asia/Tokyo",
       "rollover_at": "07:00"
     },
     "days": [
-      {
-        "date": "2026-12-22",
-        "weekday": "火",
-        "status": "open",
-        "hours": [
-          {
-            "open": "15:00",
-            "close": "24:00"
-          }
-        ]
-      },
       {
         "date": "2026-12-23",
         "weekday": "水",
@@ -8261,9 +7890,14 @@
             "close": "26:00"
           }
         ]
+      },
+      {
+        "date": "2027-01-01",
+        "weekday": "金",
+        "status": "holiday"
       }
     ],
-    "updatedAt": "2026-12-22T14:53:23.997Z"
+    "updatedAt": "2026-12-22T22:40:04.158Z"
   },
   {
     "store": {
@@ -8277,23 +7911,12 @@
       "region": "kyushu"
     },
     "range": {
-      "from": "2026-12-22",
+      "from": "2026-12-23",
       "days": 10,
       "tz": "Asia/Tokyo",
       "rollover_at": "07:00"
     },
     "days": [
-      {
-        "date": "2026-12-22",
-        "weekday": "火",
-        "status": "open",
-        "hours": [
-          {
-            "open": "11:00",
-            "close": "23:00"
-          }
-        ]
-      },
       {
         "date": "2026-12-23",
         "weekday": "水",
@@ -8392,9 +8015,14 @@
             "close": "22:00"
           }
         ]
+      },
+      {
+        "date": "2027-01-01",
+        "weekday": "金",
+        "status": "holiday"
       }
     ],
-    "updatedAt": "2026-12-22T14:53:23.997Z"
+    "updatedAt": "2026-12-22T22:40:04.158Z"
   },
   {
     "store": {
@@ -8408,23 +8036,12 @@
       "region": "kyushu"
     },
     "range": {
-      "from": "2026-12-22",
+      "from": "2026-12-23",
       "days": 10,
       "tz": "Asia/Tokyo",
       "rollover_at": "07:00"
     },
     "days": [
-      {
-        "date": "2026-12-22",
-        "weekday": "火",
-        "status": "open",
-        "hours": [
-          {
-            "open": "11:00",
-            "close": "24:00"
-          }
-        ]
-      },
       {
         "date": "2026-12-23",
         "weekday": "水",
@@ -8523,9 +8140,14 @@
             "close": "21:00"
           }
         ]
+      },
+      {
+        "date": "2027-01-01",
+        "weekday": "金",
+        "status": "holiday"
       }
     ],
-    "updatedAt": "2026-12-22T14:53:23.997Z"
+    "updatedAt": "2026-12-22T22:40:04.158Z"
   },
   {
     "store": {
@@ -8539,23 +8161,12 @@
       "region": "kanto"
     },
     "range": {
-      "from": "2026-12-22",
+      "from": "2026-12-23",
       "days": 10,
       "tz": "Asia/Tokyo",
       "rollover_at": "07:00"
     },
     "days": [
-      {
-        "date": "2026-12-22",
-        "weekday": "火",
-        "status": "open",
-        "hours": [
-          {
-            "open": "16:00",
-            "close": "24:00"
-          }
-        ]
-      },
       {
         "date": "2026-12-23",
         "weekday": "水",
@@ -8654,9 +8265,14 @@
             "close": "28:00"
           }
         ]
+      },
+      {
+        "date": "2027-01-01",
+        "weekday": "金",
+        "status": "holiday"
       }
     ],
-    "updatedAt": "2026-12-22T14:53:23.997Z"
+    "updatedAt": "2026-12-22T22:40:04.158Z"
   },
   {
     "store": {
@@ -8670,23 +8286,12 @@
       "region": "kanto"
     },
     "range": {
-      "from": "2026-12-22",
+      "from": "2026-12-23",
       "days": 10,
       "tz": "Asia/Tokyo",
       "rollover_at": "07:00"
     },
     "days": [
-      {
-        "date": "2026-12-22",
-        "weekday": "火",
-        "status": "open",
-        "hours": [
-          {
-            "open": "17:00",
-            "close": "25:00"
-          }
-        ]
-      },
       {
         "date": "2026-12-23",
         "weekday": "水",
@@ -8785,9 +8390,14 @@
             "close": "28:00"
           }
         ]
+      },
+      {
+        "date": "2027-01-01",
+        "weekday": "金",
+        "status": "holiday"
       }
     ],
-    "updatedAt": "2026-12-22T14:53:23.997Z"
+    "updatedAt": "2026-12-22T22:40:04.158Z"
   },
   {
     "store": {
@@ -8801,23 +8411,12 @@
       "region": "kanto"
     },
     "range": {
-      "from": "2026-12-22",
+      "from": "2026-12-23",
       "days": 10,
       "tz": "Asia/Tokyo",
       "rollover_at": "07:00"
     },
     "days": [
-      {
-        "date": "2026-12-22",
-        "weekday": "火",
-        "status": "open",
-        "hours": [
-          {
-            "open": "11:30",
-            "close": "23:30"
-          }
-        ]
-      },
       {
         "date": "2026-12-23",
         "weekday": "水",
@@ -8916,9 +8515,14 @@
             "close": "16:00"
           }
         ]
+      },
+      {
+        "date": "2027-01-01",
+        "weekday": "金",
+        "status": "holiday"
       }
     ],
-    "updatedAt": "2026-12-22T14:53:23.997Z"
+    "updatedAt": "2026-12-22T22:40:04.158Z"
   },
   {
     "store": {
@@ -8932,23 +8536,12 @@
       "region": "kanto"
     },
     "range": {
-      "from": "2026-12-22",
+      "from": "2026-12-23",
       "days": 10,
       "tz": "Asia/Tokyo",
       "rollover_at": "07:00"
     },
     "days": [
-      {
-        "date": "2026-12-22",
-        "weekday": "火",
-        "status": "open",
-        "hours": [
-          {
-            "open": "17:00",
-            "close": "24:00"
-          }
-        ]
-      },
       {
         "date": "2026-12-23",
         "weekday": "水",
@@ -9047,9 +8640,14 @@
             "close": "25:00"
           }
         ]
+      },
+      {
+        "date": "2027-01-01",
+        "weekday": "金",
+        "status": "holiday"
       }
     ],
-    "updatedAt": "2026-12-22T14:53:23.997Z"
+    "updatedAt": "2026-12-22T22:40:04.159Z"
   },
   {
     "store": {
@@ -9063,23 +8661,12 @@
       "region": "kanto"
     },
     "range": {
-      "from": "2026-12-22",
+      "from": "2026-12-23",
       "days": 10,
       "tz": "Asia/Tokyo",
       "rollover_at": "07:00"
     },
     "days": [
-      {
-        "date": "2026-12-22",
-        "weekday": "火",
-        "status": "open",
-        "hours": [
-          {
-            "open": "16:00",
-            "close": "24:00"
-          }
-        ]
-      },
       {
         "date": "2026-12-23",
         "weekday": "水",
@@ -9178,9 +8765,14 @@
             "close": "26:00"
           }
         ]
+      },
+      {
+        "date": "2027-01-01",
+        "weekday": "金",
+        "status": "holiday"
       }
     ],
-    "updatedAt": "2026-12-22T14:53:23.997Z"
+    "updatedAt": "2026-12-22T22:40:04.159Z"
   },
   {
     "store": {
@@ -9194,23 +8786,12 @@
       "region": "kanto"
     },
     "range": {
-      "from": "2026-12-22",
+      "from": "2026-12-23",
       "days": 10,
       "tz": "Asia/Tokyo",
       "rollover_at": "07:00"
     },
     "days": [
-      {
-        "date": "2026-12-22",
-        "weekday": "火",
-        "status": "open",
-        "hours": [
-          {
-            "open": "16:00",
-            "close": "24:00"
-          }
-        ]
-      },
       {
         "date": "2026-12-23",
         "weekday": "水",
@@ -9309,9 +8890,14 @@
             "close": "25:00"
           }
         ]
+      },
+      {
+        "date": "2027-01-01",
+        "weekday": "金",
+        "status": "holiday"
       }
     ],
-    "updatedAt": "2026-12-22T14:53:23.997Z"
+    "updatedAt": "2026-12-22T22:40:04.159Z"
   },
   {
     "store": {
@@ -9325,23 +8911,12 @@
       "region": "kanto"
     },
     "range": {
-      "from": "2026-12-22",
+      "from": "2026-12-23",
       "days": 10,
       "tz": "Asia/Tokyo",
       "rollover_at": "07:00"
     },
     "days": [
-      {
-        "date": "2026-12-22",
-        "weekday": "火",
-        "status": "open",
-        "hours": [
-          {
-            "open": "17:00",
-            "close": "24:00"
-          }
-        ]
-      },
       {
         "date": "2026-12-23",
         "weekday": "水",
@@ -9440,9 +9015,14 @@
             "close": "23:30"
           }
         ]
+      },
+      {
+        "date": "2027-01-01",
+        "weekday": "金",
+        "status": "holiday"
       }
     ],
-    "updatedAt": "2026-12-22T14:53:23.997Z"
+    "updatedAt": "2026-12-22T22:40:04.159Z"
   },
   {
     "store": {
@@ -9456,23 +9036,12 @@
       "region": "kanto"
     },
     "range": {
-      "from": "2026-12-22",
+      "from": "2026-12-23",
       "days": 10,
       "tz": "Asia/Tokyo",
       "rollover_at": "07:00"
     },
     "days": [
-      {
-        "date": "2026-12-22",
-        "weekday": "火",
-        "status": "open",
-        "hours": [
-          {
-            "open": "18:00",
-            "close": "23:30"
-          }
-        ]
-      },
       {
         "date": "2026-12-23",
         "weekday": "水",
@@ -9579,9 +9148,14 @@
             "close": "26:00"
           }
         ]
+      },
+      {
+        "date": "2027-01-01",
+        "weekday": "金",
+        "status": "holiday"
       }
     ],
-    "updatedAt": "2026-12-22T14:53:23.997Z"
+    "updatedAt": "2026-12-22T22:40:04.159Z"
   },
   {
     "store": {
@@ -9595,23 +9169,12 @@
       "region": "kanto"
     },
     "range": {
-      "from": "2026-12-22",
+      "from": "2026-12-23",
       "days": 10,
       "tz": "Asia/Tokyo",
       "rollover_at": "07:00"
     },
     "days": [
-      {
-        "date": "2026-12-22",
-        "weekday": "火",
-        "status": "open",
-        "hours": [
-          {
-            "open": "17:00",
-            "close": "24:00"
-          }
-        ]
-      },
       {
         "date": "2026-12-23",
         "weekday": "水",
@@ -9710,9 +9273,14 @@
             "close": "26:00"
           }
         ]
+      },
+      {
+        "date": "2027-01-01",
+        "weekday": "金",
+        "status": "holiday"
       }
     ],
-    "updatedAt": "2026-12-22T14:53:23.997Z"
+    "updatedAt": "2026-12-22T22:40:04.159Z"
   },
   {
     "store": {
@@ -9726,23 +9294,12 @@
       "region": "kanto"
     },
     "range": {
-      "from": "2026-12-22",
+      "from": "2026-12-23",
       "days": 10,
       "tz": "Asia/Tokyo",
       "rollover_at": "07:00"
     },
     "days": [
-      {
-        "date": "2026-12-22",
-        "weekday": "火",
-        "status": "open",
-        "hours": [
-          {
-            "open": "17:00",
-            "close": "24:30"
-          }
-        ]
-      },
       {
         "date": "2026-12-23",
         "weekday": "水",
@@ -9841,9 +9398,14 @@
             "close": "26:00"
           }
         ]
+      },
+      {
+        "date": "2027-01-01",
+        "weekday": "金",
+        "status": "holiday"
       }
     ],
-    "updatedAt": "2026-12-22T14:53:23.997Z"
+    "updatedAt": "2026-12-22T22:40:04.159Z"
   },
   {
     "store": {
@@ -9857,23 +9419,12 @@
       "region": "kanto"
     },
     "range": {
-      "from": "2026-12-22",
+      "from": "2026-12-23",
       "days": 10,
       "tz": "Asia/Tokyo",
       "rollover_at": "07:00"
     },
     "days": [
-      {
-        "date": "2026-12-22",
-        "weekday": "火",
-        "status": "open",
-        "hours": [
-          {
-            "open": "20:00",
-            "close": "24:00"
-          }
-        ]
-      },
       {
         "date": "2026-12-23",
         "weekday": "水",
@@ -9972,9 +9523,14 @@
             "close": "25:00"
           }
         ]
+      },
+      {
+        "date": "2027-01-01",
+        "weekday": "金",
+        "status": "holiday"
       }
     ],
-    "updatedAt": "2026-12-22T14:53:23.997Z"
+    "updatedAt": "2026-12-22T22:40:04.159Z"
   },
   {
     "store": {
@@ -9988,23 +9544,12 @@
       "region": "kanto"
     },
     "range": {
-      "from": "2026-12-22",
+      "from": "2026-12-23",
       "days": 10,
       "tz": "Asia/Tokyo",
       "rollover_at": "07:00"
     },
     "days": [
-      {
-        "date": "2026-12-22",
-        "weekday": "火",
-        "status": "open",
-        "hours": [
-          {
-            "open": "16:00",
-            "close": "24:00"
-          }
-        ]
-      },
       {
         "date": "2026-12-23",
         "weekday": "水",
@@ -10103,9 +9648,14 @@
             "close": "26:00"
           }
         ]
+      },
+      {
+        "date": "2027-01-01",
+        "weekday": "金",
+        "status": "holiday"
       }
     ],
-    "updatedAt": "2026-12-22T14:53:23.998Z"
+    "updatedAt": "2026-12-22T22:40:04.159Z"
   },
   {
     "store": {
@@ -10119,23 +9669,12 @@
       "region": "kanto"
     },
     "range": {
-      "from": "2026-12-22",
+      "from": "2026-12-23",
       "days": 10,
       "tz": "Asia/Tokyo",
       "rollover_at": "07:00"
     },
     "days": [
-      {
-        "date": "2026-12-22",
-        "weekday": "火",
-        "status": "open",
-        "hours": [
-          {
-            "open": "16:00",
-            "close": "24:00"
-          }
-        ]
-      },
       {
         "date": "2026-12-23",
         "weekday": "水",
@@ -10234,9 +9773,14 @@
             "close": "26:00"
           }
         ]
+      },
+      {
+        "date": "2027-01-01",
+        "weekday": "金",
+        "status": "holiday"
       }
     ],
-    "updatedAt": "2026-12-22T14:53:23.998Z"
+    "updatedAt": "2026-12-22T22:40:04.159Z"
   },
   {
     "store": {
@@ -10250,23 +9794,12 @@
       "region": "kanto"
     },
     "range": {
-      "from": "2026-12-22",
+      "from": "2026-12-23",
       "days": 10,
       "tz": "Asia/Tokyo",
       "rollover_at": "07:00"
     },
     "days": [
-      {
-        "date": "2026-12-22",
-        "weekday": "火",
-        "status": "open",
-        "hours": [
-          {
-            "open": "17:00",
-            "close": "25:00"
-          }
-        ]
-      },
       {
         "date": "2026-12-23",
         "weekday": "水",
@@ -10365,9 +9898,14 @@
             "close": "26:00"
           }
         ]
+      },
+      {
+        "date": "2027-01-01",
+        "weekday": "金",
+        "status": "holiday"
       }
     ],
-    "updatedAt": "2026-12-22T14:53:23.998Z"
+    "updatedAt": "2026-12-22T22:40:04.159Z"
   },
   {
     "store": {
@@ -10381,23 +9919,12 @@
       "region": "kanto"
     },
     "range": {
-      "from": "2026-12-22",
+      "from": "2026-12-23",
       "days": 10,
       "tz": "Asia/Tokyo",
       "rollover_at": "07:00"
     },
     "days": [
-      {
-        "date": "2026-12-22",
-        "weekday": "火",
-        "status": "open",
-        "hours": [
-          {
-            "open": "16:00",
-            "close": "24:00"
-          }
-        ]
-      },
       {
         "date": "2026-12-23",
         "weekday": "水",
@@ -10496,9 +10023,14 @@
             "close": "28:00"
           }
         ]
+      },
+      {
+        "date": "2027-01-01",
+        "weekday": "金",
+        "status": "holiday"
       }
     ],
-    "updatedAt": "2026-12-22T14:53:23.998Z"
+    "updatedAt": "2026-12-22T22:40:04.159Z"
   },
   {
     "store": {
@@ -10512,23 +10044,12 @@
       "region": "kanto"
     },
     "range": {
-      "from": "2026-12-22",
+      "from": "2026-12-23",
       "days": 10,
       "tz": "Asia/Tokyo",
       "rollover_at": "07:00"
     },
     "days": [
-      {
-        "date": "2026-12-22",
-        "weekday": "火",
-        "status": "open",
-        "hours": [
-          {
-            "open": "17:00",
-            "close": "24:00"
-          }
-        ]
-      },
       {
         "date": "2026-12-23",
         "weekday": "水",
@@ -10627,9 +10148,14 @@
             "close": "28:00"
           }
         ]
+      },
+      {
+        "date": "2027-01-01",
+        "weekday": "金",
+        "status": "holiday"
       }
     ],
-    "updatedAt": "2026-12-22T14:53:23.998Z"
+    "updatedAt": "2026-12-22T22:40:04.159Z"
   },
   {
     "store": {
@@ -10643,23 +10169,12 @@
       "region": "chubu"
     },
     "range": {
-      "from": "2026-12-22",
+      "from": "2026-12-23",
       "days": 10,
       "tz": "Asia/Tokyo",
       "rollover_at": "07:00"
     },
     "days": [
-      {
-        "date": "2026-12-22",
-        "weekday": "火",
-        "status": "open",
-        "hours": [
-          {
-            "open": "12:00",
-            "close": "24:00"
-          }
-        ]
-      },
       {
         "date": "2026-12-23",
         "weekday": "水",
@@ -10758,9 +10273,14 @@
             "close": "18:00"
           }
         ]
+      },
+      {
+        "date": "2027-01-01",
+        "weekday": "金",
+        "status": "holiday"
       }
     ],
-    "updatedAt": "2026-12-22T14:53:23.998Z"
+    "updatedAt": "2026-12-22T22:40:04.159Z"
   },
   {
     "store": {
@@ -10774,23 +10294,12 @@
       "region": "chubu"
     },
     "range": {
-      "from": "2026-12-22",
+      "from": "2026-12-23",
       "days": 10,
       "tz": "Asia/Tokyo",
       "rollover_at": "07:00"
     },
     "days": [
-      {
-        "date": "2026-12-22",
-        "weekday": "火",
-        "status": "open",
-        "hours": [
-          {
-            "open": "11:00",
-            "close": "24:00"
-          }
-        ]
-      },
       {
         "date": "2026-12-23",
         "weekday": "水",
@@ -10889,9 +10398,14 @@
             "close": "26:00"
           }
         ]
+      },
+      {
+        "date": "2027-01-01",
+        "weekday": "金",
+        "status": "holiday"
       }
     ],
-    "updatedAt": "2026-12-22T14:53:23.998Z"
+    "updatedAt": "2026-12-22T22:40:04.159Z"
   },
   {
     "store": {
@@ -10905,23 +10419,12 @@
       "region": "kanto"
     },
     "range": {
-      "from": "2026-12-22",
+      "from": "2026-12-23",
       "days": 10,
       "tz": "Asia/Tokyo",
       "rollover_at": "07:00"
     },
     "days": [
-      {
-        "date": "2026-12-22",
-        "weekday": "火",
-        "status": "open",
-        "hours": [
-          {
-            "open": "16:00",
-            "close": "23:30"
-          }
-        ]
-      },
       {
         "date": "2026-12-23",
         "weekday": "水",
@@ -11020,9 +10523,14 @@
             "close": "24:00"
           }
         ]
+      },
+      {
+        "date": "2027-01-01",
+        "weekday": "金",
+        "status": "holiday"
       }
     ],
-    "updatedAt": "2026-12-22T14:53:23.998Z"
+    "updatedAt": "2026-12-22T22:40:04.159Z"
   },
   {
     "store": {
@@ -11036,23 +10544,12 @@
       "region": "kanto"
     },
     "range": {
-      "from": "2026-12-22",
+      "from": "2026-12-23",
       "days": 10,
       "tz": "Asia/Tokyo",
       "rollover_at": "07:00"
     },
     "days": [
-      {
-        "date": "2026-12-22",
-        "weekday": "火",
-        "status": "open",
-        "hours": [
-          {
-            "open": "14:00",
-            "close": "25:00"
-          }
-        ]
-      },
       {
         "date": "2026-12-23",
         "weekday": "水",
@@ -11151,9 +10648,14 @@
             "close": "26:00"
           }
         ]
+      },
+      {
+        "date": "2027-01-01",
+        "weekday": "金",
+        "status": "holiday"
       }
     ],
-    "updatedAt": "2026-12-22T14:53:23.998Z"
+    "updatedAt": "2026-12-22T22:40:04.159Z"
   },
   {
     "store": {
@@ -11167,23 +10669,12 @@
       "region": "kanto"
     },
     "range": {
-      "from": "2026-12-22",
+      "from": "2026-12-23",
       "days": 10,
       "tz": "Asia/Tokyo",
       "rollover_at": "07:00"
     },
     "days": [
-      {
-        "date": "2026-12-22",
-        "weekday": "火",
-        "status": "open",
-        "hours": [
-          {
-            "open": "17:00",
-            "close": "24:00"
-          }
-        ]
-      },
       {
         "date": "2026-12-23",
         "weekday": "水",
@@ -11282,9 +10773,14 @@
             "close": "28:00"
           }
         ]
+      },
+      {
+        "date": "2027-01-01",
+        "weekday": "金",
+        "status": "holiday"
       }
     ],
-    "updatedAt": "2026-12-22T14:53:23.998Z"
+    "updatedAt": "2026-12-22T22:40:04.159Z"
   },
   {
     "store": {
@@ -11298,23 +10794,12 @@
       "region": "kanto"
     },
     "range": {
-      "from": "2026-12-22",
+      "from": "2026-12-23",
       "days": 10,
       "tz": "Asia/Tokyo",
       "rollover_at": "07:00"
     },
     "days": [
-      {
-        "date": "2026-12-22",
-        "weekday": "火",
-        "status": "open",
-        "hours": [
-          {
-            "open": "16:00",
-            "close": "24:00"
-          }
-        ]
-      },
       {
         "date": "2026-12-23",
         "weekday": "水",
@@ -11413,9 +10898,14 @@
             "close": "26:00"
           }
         ]
+      },
+      {
+        "date": "2027-01-01",
+        "weekday": "金",
+        "status": "holiday"
       }
     ],
-    "updatedAt": "2026-12-22T14:53:23.998Z"
+    "updatedAt": "2026-12-22T22:40:04.159Z"
   },
   {
     "store": {
@@ -11429,23 +10919,12 @@
       "region": "kanto"
     },
     "range": {
-      "from": "2026-12-22",
+      "from": "2026-12-23",
       "days": 10,
       "tz": "Asia/Tokyo",
       "rollover_at": "07:00"
     },
     "days": [
-      {
-        "date": "2026-12-22",
-        "weekday": "火",
-        "status": "open",
-        "hours": [
-          {
-            "open": "16:00",
-            "close": "24:00"
-          }
-        ]
-      },
       {
         "date": "2026-12-23",
         "weekday": "水",
@@ -11544,9 +11023,14 @@
             "close": "25:00"
           }
         ]
+      },
+      {
+        "date": "2027-01-01",
+        "weekday": "金",
+        "status": "holiday"
       }
     ],
-    "updatedAt": "2026-12-22T14:53:23.998Z"
+    "updatedAt": "2026-12-22T22:40:04.159Z"
   },
   {
     "store": {
@@ -11560,23 +11044,12 @@
       "region": "kanto"
     },
     "range": {
-      "from": "2026-12-22",
+      "from": "2026-12-23",
       "days": 10,
       "tz": "Asia/Tokyo",
       "rollover_at": "07:00"
     },
     "days": [
-      {
-        "date": "2026-12-22",
-        "weekday": "火",
-        "status": "open",
-        "hours": [
-          {
-            "open": "16:00",
-            "close": "24:00"
-          }
-        ]
-      },
       {
         "date": "2026-12-23",
         "weekday": "水",
@@ -11675,9 +11148,14 @@
             "close": "26:00"
           }
         ]
+      },
+      {
+        "date": "2027-01-01",
+        "weekday": "金",
+        "status": "holiday"
       }
     ],
-    "updatedAt": "2026-12-22T14:53:23.999Z"
+    "updatedAt": "2026-12-22T22:40:04.159Z"
   },
   {
     "store": {
@@ -11691,23 +11169,12 @@
       "region": "kinki"
     },
     "range": {
-      "from": "2026-12-22",
+      "from": "2026-12-23",
       "days": 10,
       "tz": "Asia/Tokyo",
       "rollover_at": "07:00"
     },
     "days": [
-      {
-        "date": "2026-12-22",
-        "weekday": "火",
-        "status": "open",
-        "hours": [
-          {
-            "open": "12:00",
-            "close": "23:30"
-          }
-        ]
-      },
       {
         "date": "2026-12-23",
         "weekday": "水",
@@ -11806,9 +11273,20 @@
             "close": "25:00"
           }
         ]
+      },
+      {
+        "date": "2027-01-01",
+        "weekday": "金",
+        "status": "open",
+        "hours": [
+          {
+            "open": "12:00",
+            "close": "23:00"
+          }
+        ]
       }
     ],
-    "updatedAt": "2026-12-22T14:53:23.999Z"
+    "updatedAt": "2026-12-22T22:40:04.159Z"
   },
   {
     "store": {
@@ -11822,23 +11300,12 @@
       "region": "chubu"
     },
     "range": {
-      "from": "2026-12-22",
+      "from": "2026-12-23",
       "days": 10,
       "tz": "Asia/Tokyo",
       "rollover_at": "07:00"
     },
     "days": [
-      {
-        "date": "2026-12-22",
-        "weekday": "火",
-        "status": "open",
-        "hours": [
-          {
-            "open": "11:00",
-            "close": "24:00"
-          }
-        ]
-      },
       {
         "date": "2026-12-23",
         "weekday": "水",
@@ -11937,9 +11404,14 @@
             "close": "28:00"
           }
         ]
+      },
+      {
+        "date": "2027-01-01",
+        "weekday": "金",
+        "status": "holiday"
       }
     ],
-    "updatedAt": "2026-12-22T14:53:23.999Z"
+    "updatedAt": "2026-12-22T22:40:04.159Z"
   },
   {
     "store": {
@@ -11953,23 +11425,12 @@
       "region": "kinki"
     },
     "range": {
-      "from": "2026-12-22",
+      "from": "2026-12-23",
       "days": 10,
       "tz": "Asia/Tokyo",
       "rollover_at": "07:00"
     },
     "days": [
-      {
-        "date": "2026-12-22",
-        "weekday": "火",
-        "status": "open",
-        "hours": [
-          {
-            "open": "17:00",
-            "close": "24:00"
-          }
-        ]
-      },
       {
         "date": "2026-12-23",
         "weekday": "水",
@@ -12068,9 +11529,14 @@
             "close": "26:00"
           }
         ]
+      },
+      {
+        "date": "2027-01-01",
+        "weekday": "金",
+        "status": "holiday"
       }
     ],
-    "updatedAt": "2026-12-22T14:53:23.999Z"
+    "updatedAt": "2026-12-22T22:40:04.159Z"
   },
   {
     "store": {
@@ -12084,23 +11550,12 @@
       "region": "kinki"
     },
     "range": {
-      "from": "2026-12-22",
+      "from": "2026-12-23",
       "days": 10,
       "tz": "Asia/Tokyo",
       "rollover_at": "07:00"
     },
     "days": [
-      {
-        "date": "2026-12-22",
-        "weekday": "火",
-        "status": "open",
-        "hours": [
-          {
-            "open": "16:00",
-            "close": "23:30"
-          }
-        ]
-      },
       {
         "date": "2026-12-23",
         "weekday": "水",
@@ -12199,9 +11654,14 @@
             "close": "26:00"
           }
         ]
+      },
+      {
+        "date": "2027-01-01",
+        "weekday": "金",
+        "status": "holiday"
       }
     ],
-    "updatedAt": "2026-12-22T14:53:23.999Z"
+    "updatedAt": "2026-12-22T22:40:04.159Z"
   },
   {
     "store": {
@@ -12215,23 +11675,12 @@
       "region": "kinki"
     },
     "range": {
-      "from": "2026-12-22",
+      "from": "2026-12-23",
       "days": 10,
       "tz": "Asia/Tokyo",
       "rollover_at": "07:00"
     },
     "days": [
-      {
-        "date": "2026-12-22",
-        "weekday": "火",
-        "status": "open",
-        "hours": [
-          {
-            "open": "16:00",
-            "close": "24:00"
-          }
-        ]
-      },
       {
         "date": "2026-12-23",
         "weekday": "水",
@@ -12330,9 +11779,14 @@
             "close": "27:00"
           }
         ]
+      },
+      {
+        "date": "2027-01-01",
+        "weekday": "金",
+        "status": "holiday"
       }
     ],
-    "updatedAt": "2026-12-22T14:53:23.999Z"
+    "updatedAt": "2026-12-22T22:40:04.159Z"
   },
   {
     "store": {
@@ -12346,23 +11800,12 @@
       "region": "kinki"
     },
     "range": {
-      "from": "2026-12-22",
+      "from": "2026-12-23",
       "days": 10,
       "tz": "Asia/Tokyo",
       "rollover_at": "07:00"
     },
     "days": [
-      {
-        "date": "2026-12-22",
-        "weekday": "火",
-        "status": "open",
-        "hours": [
-          {
-            "open": "11:00",
-            "close": "23:00"
-          }
-        ]
-      },
       {
         "date": "2026-12-23",
         "weekday": "水",
@@ -12461,9 +11904,14 @@
             "close": "20:00"
           }
         ]
+      },
+      {
+        "date": "2027-01-01",
+        "weekday": "金",
+        "status": "holiday"
       }
     ],
-    "updatedAt": "2026-12-22T14:53:23.999Z"
+    "updatedAt": "2026-12-22T22:40:04.160Z"
   },
   {
     "store": {
@@ -12477,23 +11925,12 @@
       "region": "kinki"
     },
     "range": {
-      "from": "2026-12-22",
+      "from": "2026-12-23",
       "days": 10,
       "tz": "Asia/Tokyo",
       "rollover_at": "07:00"
     },
     "days": [
-      {
-        "date": "2026-12-22",
-        "weekday": "火",
-        "status": "open",
-        "hours": [
-          {
-            "open": "11:30",
-            "close": "23:30"
-          }
-        ]
-      },
       {
         "date": "2026-12-23",
         "weekday": "水",
@@ -12592,9 +12029,14 @@
             "close": "22:00"
           }
         ]
+      },
+      {
+        "date": "2027-01-01",
+        "weekday": "金",
+        "status": "holiday"
       }
     ],
-    "updatedAt": "2026-12-22T14:53:23.999Z"
+    "updatedAt": "2026-12-22T22:40:04.160Z"
   },
   {
     "store": {
@@ -12608,23 +12050,12 @@
       "region": "kinki"
     },
     "range": {
-      "from": "2026-12-22",
+      "from": "2026-12-23",
       "days": 10,
       "tz": "Asia/Tokyo",
       "rollover_at": "07:00"
     },
     "days": [
-      {
-        "date": "2026-12-22",
-        "weekday": "火",
-        "status": "open",
-        "hours": [
-          {
-            "open": "16:00",
-            "close": "25:00"
-          }
-        ]
-      },
       {
         "date": "2026-12-23",
         "weekday": "水",
@@ -12723,9 +12154,14 @@
             "close": "26:00"
           }
         ]
+      },
+      {
+        "date": "2027-01-01",
+        "weekday": "金",
+        "status": "holiday"
       }
     ],
-    "updatedAt": "2026-12-22T14:53:23.999Z"
+    "updatedAt": "2026-12-22T22:40:04.160Z"
   },
   {
     "store": {
@@ -12739,17 +12175,12 @@
       "region": "kyushu"
     },
     "range": {
-      "from": "2026-12-22",
+      "from": "2026-12-23",
       "days": 10,
       "tz": "Asia/Tokyo",
       "rollover_at": "07:00"
     },
     "days": [
-      {
-        "date": "2026-12-22",
-        "weekday": "火",
-        "status": "holiday"
-      },
       {
         "date": "2026-12-23",
         "weekday": "水",
@@ -12794,9 +12225,14 @@
         "date": "2026-12-31",
         "weekday": "木",
         "status": "holiday"
+      },
+      {
+        "date": "2027-01-01",
+        "weekday": "金",
+        "status": "holiday"
       }
     ],
-    "updatedAt": "2026-12-22T14:53:23.999Z"
+    "updatedAt": "2026-12-22T22:40:04.160Z"
   },
   {
     "store": {
@@ -12810,23 +12246,12 @@
       "region": "kyushu"
     },
     "range": {
-      "from": "2026-12-22",
+      "from": "2026-12-23",
       "days": 10,
       "tz": "Asia/Tokyo",
       "rollover_at": "07:00"
     },
     "days": [
-      {
-        "date": "2026-12-22",
-        "weekday": "火",
-        "status": "open",
-        "hours": [
-          {
-            "open": "17:00",
-            "close": "25:00"
-          }
-        ]
-      },
       {
         "date": "2026-12-23",
         "weekday": "水",
@@ -12925,9 +12350,14 @@
             "close": "27:00"
           }
         ]
+      },
+      {
+        "date": "2027-01-01",
+        "weekday": "金",
+        "status": "holiday"
       }
     ],
-    "updatedAt": "2026-12-22T14:53:23.999Z"
+    "updatedAt": "2026-12-22T22:40:04.160Z"
   },
   {
     "store": {
@@ -12941,23 +12371,12 @@
       "region": "kyushu"
     },
     "range": {
-      "from": "2026-12-22",
+      "from": "2026-12-23",
       "days": 10,
       "tz": "Asia/Tokyo",
       "rollover_at": "07:00"
     },
     "days": [
-      {
-        "date": "2026-12-22",
-        "weekday": "火",
-        "status": "open",
-        "hours": [
-          {
-            "open": "11:00",
-            "close": "25:00"
-          }
-        ]
-      },
       {
         "date": "2026-12-23",
         "weekday": "水",
@@ -13056,9 +12475,20 @@
             "close": "26:00"
           }
         ]
+      },
+      {
+        "date": "2027-01-01",
+        "weekday": "金",
+        "status": "open",
+        "hours": [
+          {
+            "open": "11:00",
+            "close": "24:00"
+          }
+        ]
       }
     ],
-    "updatedAt": "2026-12-22T14:53:23.999Z"
+    "updatedAt": "2026-12-22T22:40:04.160Z"
   },
   {
     "store": {
@@ -13072,23 +12502,12 @@
       "region": "kinki"
     },
     "range": {
-      "from": "2026-12-22",
+      "from": "2026-12-23",
       "days": 10,
       "tz": "Asia/Tokyo",
       "rollover_at": "07:00"
     },
     "days": [
-      {
-        "date": "2026-12-22",
-        "weekday": "火",
-        "status": "open",
-        "hours": [
-          {
-            "open": "12:00",
-            "close": "23:00"
-          }
-        ]
-      },
       {
         "date": "2026-12-23",
         "weekday": "水",
@@ -13191,9 +12610,14 @@
             "close": "25:00"
           }
         ]
+      },
+      {
+        "date": "2027-01-01",
+        "weekday": "金",
+        "status": "holiday"
       }
     ],
-    "updatedAt": "2026-12-22T14:53:24.000Z"
+    "updatedAt": "2026-12-22T22:40:04.160Z"
   },
   {
     "store": {
@@ -13207,23 +12631,12 @@
       "region": "chubu"
     },
     "range": {
-      "from": "2026-12-22",
+      "from": "2026-12-23",
       "days": 10,
       "tz": "Asia/Tokyo",
       "rollover_at": "07:00"
     },
     "days": [
-      {
-        "date": "2026-12-22",
-        "weekday": "火",
-        "status": "open",
-        "hours": [
-          {
-            "open": "17:00",
-            "close": "24:00"
-          }
-        ]
-      },
       {
         "date": "2026-12-23",
         "weekday": "水",
@@ -13322,9 +12735,14 @@
             "close": "26:00"
           }
         ]
+      },
+      {
+        "date": "2027-01-01",
+        "weekday": "金",
+        "status": "holiday"
       }
     ],
-    "updatedAt": "2026-12-22T14:53:24.000Z"
+    "updatedAt": "2026-12-22T22:40:04.160Z"
   },
   {
     "store": {
@@ -13338,23 +12756,12 @@
       "region": "chubu"
     },
     "range": {
-      "from": "2026-12-22",
+      "from": "2026-12-23",
       "days": 10,
       "tz": "Asia/Tokyo",
       "rollover_at": "07:00"
     },
     "days": [
-      {
-        "date": "2026-12-22",
-        "weekday": "火",
-        "status": "open",
-        "hours": [
-          {
-            "open": "12:00",
-            "close": "25:00"
-          }
-        ]
-      },
       {
         "date": "2026-12-23",
         "weekday": "水",
@@ -13453,9 +12860,14 @@
             "close": "26:00"
           }
         ]
+      },
+      {
+        "date": "2027-01-01",
+        "weekday": "金",
+        "status": "holiday"
       }
     ],
-    "updatedAt": "2026-12-22T14:53:24.000Z"
+    "updatedAt": "2026-12-22T22:40:04.160Z"
   },
   {
     "store": {
@@ -13469,23 +12881,12 @@
       "region": "chubu"
     },
     "range": {
-      "from": "2026-12-22",
+      "from": "2026-12-23",
       "days": 10,
       "tz": "Asia/Tokyo",
       "rollover_at": "07:00"
     },
     "days": [
-      {
-        "date": "2026-12-22",
-        "weekday": "火",
-        "status": "open",
-        "hours": [
-          {
-            "open": "16:00",
-            "close": "24:00"
-          }
-        ]
-      },
       {
         "date": "2026-12-23",
         "weekday": "水",
@@ -13584,9 +12985,14 @@
             "close": "24:00"
           }
         ]
+      },
+      {
+        "date": "2027-01-01",
+        "weekday": "金",
+        "status": "holiday"
       }
     ],
-    "updatedAt": "2026-12-22T14:53:24.000Z"
+    "updatedAt": "2026-12-22T22:40:04.160Z"
   },
   {
     "store": {
@@ -13600,23 +13006,12 @@
       "region": "kinki"
     },
     "range": {
-      "from": "2026-12-22",
+      "from": "2026-12-23",
       "days": 10,
       "tz": "Asia/Tokyo",
       "rollover_at": "07:00"
     },
     "days": [
-      {
-        "date": "2026-12-22",
-        "weekday": "火",
-        "status": "open",
-        "hours": [
-          {
-            "open": "17:00",
-            "close": "24:00"
-          }
-        ]
-      },
       {
         "date": "2026-12-23",
         "weekday": "水",
@@ -13715,9 +13110,14 @@
             "close": "28:00"
           }
         ]
+      },
+      {
+        "date": "2027-01-01",
+        "weekday": "金",
+        "status": "holiday"
       }
     ],
-    "updatedAt": "2026-12-22T14:53:24.000Z"
+    "updatedAt": "2026-12-22T22:40:04.160Z"
   },
   {
     "store": {
@@ -13731,23 +13131,12 @@
       "region": "chubu"
     },
     "range": {
-      "from": "2026-12-22",
+      "from": "2026-12-23",
       "days": 10,
       "tz": "Asia/Tokyo",
       "rollover_at": "07:00"
     },
     "days": [
-      {
-        "date": "2026-12-22",
-        "weekday": "火",
-        "status": "open",
-        "hours": [
-          {
-            "open": "12:00",
-            "close": "23:00"
-          }
-        ]
-      },
       {
         "date": "2026-12-23",
         "weekday": "水",
@@ -13846,9 +13235,14 @@
             "close": "26:00"
           }
         ]
+      },
+      {
+        "date": "2027-01-01",
+        "weekday": "金",
+        "status": "holiday"
       }
     ],
-    "updatedAt": "2026-12-22T14:53:24.000Z"
+    "updatedAt": "2026-12-22T22:40:04.160Z"
   },
   {
     "store": {
@@ -13862,23 +13256,12 @@
       "region": "kinki"
     },
     "range": {
-      "from": "2026-12-22",
+      "from": "2026-12-23",
       "days": 10,
       "tz": "Asia/Tokyo",
       "rollover_at": "07:00"
     },
     "days": [
-      {
-        "date": "2026-12-22",
-        "weekday": "火",
-        "status": "open",
-        "hours": [
-          {
-            "open": "17:00",
-            "close": "23:30"
-          }
-        ]
-      },
       {
         "date": "2026-12-23",
         "weekday": "水",
@@ -13977,9 +13360,14 @@
             "close": "23:30"
           }
         ]
+      },
+      {
+        "date": "2027-01-01",
+        "weekday": "金",
+        "status": "holiday"
       }
     ],
-    "updatedAt": "2026-12-22T14:53:24.000Z"
+    "updatedAt": "2026-12-22T22:40:04.160Z"
   },
   {
     "store": {
@@ -13993,23 +13381,12 @@
       "region": "kinki"
     },
     "range": {
-      "from": "2026-12-22",
+      "from": "2026-12-23",
       "days": 10,
       "tz": "Asia/Tokyo",
       "rollover_at": "07:00"
     },
     "days": [
-      {
-        "date": "2026-12-22",
-        "weekday": "火",
-        "status": "open",
-        "hours": [
-          {
-            "open": "16:00",
-            "close": "23:30"
-          }
-        ]
-      },
       {
         "date": "2026-12-23",
         "weekday": "水",
@@ -14108,9 +13485,14 @@
             "close": "25:00"
           }
         ]
+      },
+      {
+        "date": "2027-01-01",
+        "weekday": "金",
+        "status": "holiday"
       }
     ],
-    "updatedAt": "2026-12-22T14:53:24.000Z"
+    "updatedAt": "2026-12-22T22:40:04.160Z"
   },
   {
     "store": {
@@ -14124,23 +13506,12 @@
       "region": "kinki"
     },
     "range": {
-      "from": "2026-12-22",
+      "from": "2026-12-23",
       "days": 10,
       "tz": "Asia/Tokyo",
       "rollover_at": "07:00"
     },
     "days": [
-      {
-        "date": "2026-12-22",
-        "weekday": "火",
-        "status": "open",
-        "hours": [
-          {
-            "open": "12:00",
-            "close": "23:00"
-          }
-        ]
-      },
       {
         "date": "2026-12-23",
         "weekday": "水",
@@ -14243,9 +13614,14 @@
             "close": "20:00"
           }
         ]
+      },
+      {
+        "date": "2027-01-01",
+        "weekday": "金",
+        "status": "holiday"
       }
     ],
-    "updatedAt": "2026-12-22T14:53:24.001Z"
+    "updatedAt": "2026-12-22T22:40:04.160Z"
   },
   {
     "store": {
@@ -14259,23 +13635,12 @@
       "region": "kinki"
     },
     "range": {
-      "from": "2026-12-22",
+      "from": "2026-12-23",
       "days": 10,
       "tz": "Asia/Tokyo",
       "rollover_at": "07:00"
     },
     "days": [
-      {
-        "date": "2026-12-22",
-        "weekday": "火",
-        "status": "open",
-        "hours": [
-          {
-            "open": "17:00",
-            "close": "25:00"
-          }
-        ]
-      },
       {
         "date": "2026-12-23",
         "weekday": "水",
@@ -14374,9 +13739,14 @@
             "close": "28:00"
           }
         ]
+      },
+      {
+        "date": "2027-01-01",
+        "weekday": "金",
+        "status": "holiday"
       }
     ],
-    "updatedAt": "2026-12-22T14:53:24.001Z"
+    "updatedAt": "2026-12-22T22:40:04.160Z"
   },
   {
     "store": {
@@ -14390,23 +13760,12 @@
       "region": "kinki"
     },
     "range": {
-      "from": "2026-12-22",
+      "from": "2026-12-23",
       "days": 10,
       "tz": "Asia/Tokyo",
       "rollover_at": "07:00"
     },
     "days": [
-      {
-        "date": "2026-12-22",
-        "weekday": "火",
-        "status": "open",
-        "hours": [
-          {
-            "open": "17:00",
-            "close": "25:00"
-          }
-        ]
-      },
       {
         "date": "2026-12-23",
         "weekday": "水",
@@ -14505,9 +13864,14 @@
             "close": "28:00"
           }
         ]
+      },
+      {
+        "date": "2027-01-01",
+        "weekday": "金",
+        "status": "holiday"
       }
     ],
-    "updatedAt": "2026-12-22T14:53:24.001Z"
+    "updatedAt": "2026-12-22T22:40:04.160Z"
   },
   {
     "store": {
@@ -14521,23 +13885,12 @@
       "region": "kinki"
     },
     "range": {
-      "from": "2026-12-22",
+      "from": "2026-12-23",
       "days": 10,
       "tz": "Asia/Tokyo",
       "rollover_at": "07:00"
     },
     "days": [
-      {
-        "date": "2026-12-22",
-        "weekday": "火",
-        "status": "open",
-        "hours": [
-          {
-            "open": "11:00",
-            "close": "24:00"
-          }
-        ]
-      },
       {
         "date": "2026-12-23",
         "weekday": "水",
@@ -14636,9 +13989,20 @@
             "close": "22:00"
           }
         ]
+      },
+      {
+        "date": "2027-01-01",
+        "weekday": "金",
+        "status": "open",
+        "hours": [
+          {
+            "open": "11:00",
+            "close": "22:00"
+          }
+        ]
       }
     ],
-    "updatedAt": "2026-12-22T14:53:24.001Z"
+    "updatedAt": "2026-12-22T22:40:04.160Z"
   },
   {
     "store": {
@@ -14652,23 +14016,12 @@
       "region": "kinki"
     },
     "range": {
-      "from": "2026-12-22",
+      "from": "2026-12-23",
       "days": 10,
       "tz": "Asia/Tokyo",
       "rollover_at": "07:00"
     },
     "days": [
-      {
-        "date": "2026-12-22",
-        "weekday": "火",
-        "status": "open",
-        "hours": [
-          {
-            "open": "11:00",
-            "close": "25:00"
-          }
-        ]
-      },
       {
         "date": "2026-12-23",
         "weekday": "水",
@@ -14767,9 +14120,14 @@
             "close": "25:00"
           }
         ]
+      },
+      {
+        "date": "2027-01-01",
+        "weekday": "金",
+        "status": "holiday"
       }
     ],
-    "updatedAt": "2026-12-22T14:53:24.001Z"
+    "updatedAt": "2026-12-22T22:40:04.160Z"
   },
   {
     "store": {
@@ -14783,23 +14141,12 @@
       "region": "chugoku"
     },
     "range": {
-      "from": "2026-12-22",
+      "from": "2026-12-23",
       "days": 10,
       "tz": "Asia/Tokyo",
       "rollover_at": "07:00"
     },
     "days": [
-      {
-        "date": "2026-12-22",
-        "weekday": "火",
-        "status": "open",
-        "hours": [
-          {
-            "open": "16:00",
-            "close": "24:00"
-          }
-        ]
-      },
       {
         "date": "2026-12-23",
         "weekday": "水",
@@ -14898,9 +14245,14 @@
             "close": "26:00"
           }
         ]
+      },
+      {
+        "date": "2027-01-01",
+        "weekday": "金",
+        "status": "holiday"
       }
     ],
-    "updatedAt": "2026-12-22T14:53:24.001Z"
+    "updatedAt": "2026-12-22T22:40:04.160Z"
   },
   {
     "store": {
@@ -14914,23 +14266,12 @@
       "region": "hokkaido"
     },
     "range": {
-      "from": "2026-12-22",
+      "from": "2026-12-23",
       "days": 10,
       "tz": "Asia/Tokyo",
       "rollover_at": "07:00"
     },
     "days": [
-      {
-        "date": "2026-12-22",
-        "weekday": "火",
-        "status": "open",
-        "hours": [
-          {
-            "open": "11:00",
-            "close": "24:00"
-          }
-        ]
-      },
       {
         "date": "2026-12-23",
         "weekday": "水",
@@ -15029,8 +14370,13 @@
             "close": "17:00"
           }
         ]
+      },
+      {
+        "date": "2027-01-01",
+        "weekday": "金",
+        "status": "holiday"
       }
     ],
-    "updatedAt": "2026-12-22T14:53:24.001Z"
+    "updatedAt": "2026-12-22T22:40:04.160Z"
   }
 ]
